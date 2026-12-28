@@ -1,0 +1,121 @@
+DEVILMAN (PlayStation, Bandai, 2000) - INGLESE + ITALIANO, v1.0 BETA
+=============================================================
+Lingua e comandi (classici o moderni) a scelta, su un solo disco
+(C)2026 Segata Kenshiro Italian Translation
+
+Cos'è
+-----
+Una patch che traduce in inglese e in italiano, direttamente dal giapponese, Devilman per PlayStation (SLPS-02275):
+- sottotitoli per tutte le battute parlate, che in origine non hanno alcun testo: 574 voci nei tre capitoli,
+  più la versione TV dei capitoli 1 e 2 (compreso il suo finale diverso del capitolo 2);
+- i 94 messaggi che compaiono esplorando, il diario e il rapporto del professor Asuka, i titoli del giornale;
+- l'inventario, la spiegazione dei comandi, i titoli dei capitoli, l'avviso iniziale, i titoli di coda e la schermata finale.
+Le voci restano in giapponese. La patch NON contiene il gioco: serve la copia del tuo disco.
+
+Lingua e comandi si scelgono nel menu
+-------------------------------------
+Il gioco parte in inglese con i comandi classici. Nel menu Option ci sono due righe nuove:
+- Language / Lingua: English o Italiano. Cambia subito, senza riavviare.
+- Movement / Movimento: Classic o Modern (Classico o Moderno).
+Vai sulla riga e premi sinistra, destra o cerchio. Le due scelte finiscono nella memory card con le altre opzioni: caricando la
+partita tornano da sole.
+Si cambiano solo dal menu iniziale, non durante la partita. Dopo aver spento la console senza caricare un salvataggio si
+riparte in inglese. I menu del gioco restano in inglese, come nell'originale.
+
+Cosa cambia in modalità moderna
+-------------------------------
+Akira (capitolo 1)
+- La croce vale anche da accucciato (triangolo), in silenzio (cerchio) e appeso (X).
+- Casse: la direzione verso cui spingi fa avanzare la cassa, di lato o indietro la lasci.
+- Schivate: tieni premuto R2 e i comandi tornano classici, doppio tocco compreso.
+Devilman e Akira nei capitoli 2 e 3
+- Scatto: due tocchi della stessa direzione. Ti muovi sempre in avanti: niente passi di lato o all'indietro.
+- L2 o R2 con una direzione: ti giri da quella parte (onda psichica).
+- Quadrato o X mentre avanzi: colpo in avanzata, da qualunque parte tu vada.
+- Restano come nel manuale: giù + cerchio (colpo caricato) e triangolo + cerchio + giù. Premi i tasti insieme.
+- Se tieni premuta una direzione quando cambia l'inquadratura, continui dritto finché non cambi direzione.
+
+Cosa serve
+----------
+L'immagine del disco in formato BIN/CUE a due tracce. La patch si applica SOLO alla traccia 1:
+  Devil Man (Japan) (Track 1).bin
+  dimensione  184.702.560 byte
+  MD5         cfae8a0bad1d83189373bd7740002079
+  SHA-1       1b3f0219a9f564dcbdbca618a79fea5806fc5e7c
+  CRC32       2ef1c374
+Parti dal disco GIAPPONESE originale, mai da un disco già modificato.
+
+Come si applica
+---------------
+1. Fai una copia della cartella del gioco e tieni da parte l'originale.
+2. Con Delta Patcher (Windows, macOS, Linux) scegli la traccia 1, scegli il file .xdelta e applica la patch. Oppure da terminale:
+     xdelta3 -d -s "Devil Man (Japan) (Track 1).bin" "nome della patch.xdelta" "traccia 1 modificata.bin"
+3. Dai al file ottenuto lo stesso nome della traccia 1 originale e mettilo al suo posto nella COPIA: il file .cue e la
+   traccia 2 (audio) restano quelli originali.
+4. Avvia il gioco dal file .cue.
+
+Risultato atteso (traccia 1)
+----------------------------
+  dimensione  184.702.560 byte (la stessa: entra su un normale CD)
+  MD5    52a53ff3b94099679e0ed399c9546499
+  SHA-1  3946af86db9f74abcb2ab38c548ec6cd23a525f1
+  CRC32  e85f07e2
+Se le impronte non coincidono, il disco di partenza non è quello giusto.
+
+Con cosa è stata provata (Mednafen 1.32.1 su Mac, comandi programmati)
+----------------------------------------------------------------------
+Su questo disco unico:
+- Avvio in inglese; menu Option con tutte le righe nuove, lingua cambiata dieci volte di fila, spiegazione dei comandi in italiano,
+  uscita con X e con cerchio.
+- Inizio dei tre capitoli in italiano e in inglese; versione TV: capitolo 1 in italiano, capitolo 2 in inglese.
+- Tutti gli oggetti dell'inventario e titoli di coda della versione TV nelle due lingue; schermata finale in italiano.
+- Dopo il finale, con italiano e comandi moderni, si torna al titolo e le due scelte restano.
+- Memory card: salvataggio, riavvio e caricamento in italiano/moderno; un salvataggio inglese/classico caricato dopo aver scelto
+  l'italiano.
+- Comandi moderni, otto direzioni: giuste in 28 stanze del capitolo 1 (italiano e inglese) e in tutte le 53 stanze del capitolo 2
+  raggiungibili dalle porte (italiano), comprese le arene di Zan, di Jinmen e dello scontro finale. Dove ci sono nemici la prova è
+  fatta con l'energia bloccata da un trucco; mentre viene colpito il personaggio non risponde. I boss non sono stati battuti così.
+- Combattimenti con un giocatore automatico (capitolo 2, energia vera, energia psichica di partenza portata al valore che
+  permette la trasformazione): contro i demoni comuni, su 14 scontri, 9 vinti e 1 perso coi comandi moderni, 7 vinti e 1 perso
+  coi classici; gli altri non erano finiti allo scadere del tempo. Contro i boss ha perso sempre, con entrambi i comandi.
+- Comandi classici: stessi movimenti del disco senza i comandi moderni, passo per passo, in due situazioni (capitolo 1 e capitolo 2).
+- 28 voci della versione TV erano doppie nel disco: ora si leggono dalla copia uguale, e lo spazio liberato ospita la seconda lingua.
+  Fatte partire una per una nel gioco: i dati caricati sono quelli originali.
+- Tutti i file delle due lingue confrontati con quelli delle versioni di lavoro a una lingua sola; codici di controllo del CD (EDC/ECC) validi.
+Provato solo con le versioni di lavoro a una lingua sola, che hanno gli stessi testi e lo stesso codice dei comandi: tutte le stanze con punti da esaminare,
+scontri finali, casse, appigli, porte e scale, trasformazione.
+NON provati: partita intera, enigmi, finale del capitolo 1, finali della versione TV, console vera, CD masterizzato, altri emulatori,
+Delta Patcher e xdelta3 (la patch è stata verificata con un applicatore scritto apposta).
+Se il gioco si blocca o compaiono grafiche rovinate, segnala il punto esatto, la lingua e i comandi scelti.
+
+Limiti conosciuti
+-----------------
+- Le voci non hanno un testo nel disco: sono state trascritte dall'audio con un programma di riconoscimento e corrette dal
+  contesto. Qualche battuta gridata può essere imprecisa. Urla e versi senza parole non hanno sottotitolo.
+- Le scritte di fine capitolo e i messaggi legati a momenti precisi della storia sono stati controllati solo nelle
+  immagini costruite. L'accordo tra voce e sottotitolo è calcolato, non ascoltato in gioco.
+- Restano come nell'originale: il logo e il copyright del titolo, i menu (già in inglese), i versi della sigla
+  impressi nel filmato TV e le scritte sulle pareti e sui manifesti dello scenario.
+- Nomi nei titoli di coda: ci sono i caratteri originali con la pronuncia accanto (sotto, nella versione TV). In giapponese
+  la lettura di un nome non si ricava con certezza dai caratteri: 35 su 67 sono confermate da fonti, queste 32 sono solo
+  probabili. Se ne conosci una giusta, segnalala:
+    Yoshimitsu Watanabe 渡辺よしみつ; Daisuke Umino 海野大輔; Hirotoshi Baba 馬場博年;
+    Masato Takahashi 高橋正人; Satoshi Kazuma 加津間聡; Masahiro Kamada 鎌田政宏;
+    Hirotomo Sakamoto 坂元宏知; Masakazu Dohi 土肥正和; Takashi Watanabe 渡部貴司;
+    Taira Sanuki 讃岐平; Naoaki Isshiki 一色直朗; Takami Kubo 久保貴美;
+    Tetsuya Otsu 大津哲也; Masahiro Wada 和田雅弘; Kazuhisa Higuchi 樋口和久;
+    Tsuyoshi Furihata 降旗剛; Hideyuki Kikuchi 菊地秀行; Toshihiro Uchibori 内堀利広;
+    Hirokazu Tamai 玉井裕和; Minako Sahara 佐原美奈子; Hiroko Yamada 山田浩子;
+    Koichi Akiyama 秋山晃一; Yoshiko Murai 村井佳子; Hiroki Abe 阿部裕軌;
+    Akihisa Saotome 五月女晃久; Yasuyuki Takahashi 高橋康之; Mitsuru Hidaka 日高充;
+    Takayuki Aihara 相原高幸; Takanori Arima 有馬孝哲; Takashi Hayashi 林隆司;
+    Hideaki Tomioka 富岡英明; Koji Hoshikawa 干川耕司.
+- «1階» è reso con pianterreno e «2階» con piano di sopra.
+- Nomi: Silen (シレーヌ), Akira Fudo, Ryo Asuka, Miki Makimura, Jinmen, Kaim, Agwel, Gelmer; «demoni» per デーモン.
+
+Ringraziamenti
+--------------
+- Carattere: Cabin (Impallari Type, SIL Open Font License).
+- Go Nagai, Dynamic Planning e Bandai: l'opera e il gioco, di cui restano gli unici proprietari.
+
+Traduzione amatoriale e gratuita. Non vendere la patch e non distribuire dischi già modificati.

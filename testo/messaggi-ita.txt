@@ -1,0 +1,95 @@
+# Messaggi EVEMES.BIN: indirizzo | righe separate da /   (le prime righe YES NO, A B e la freccia restano al loro posto)
+000000|Le scale sono distrutte…/Non posso abbandonare Ryo./Ci sarà un'altra via per il piano di sopra…
+001000|Ryo mi chiama, torniamo indietro.
+001800|Devo andare da Ryo…
+002000|Devo andare da Ryo…
+002800|C'è un kit medico (HP). Lo prendi?
+003000|C'è un portapillole (HP). Lo prendi?
+003800|C'è un kit medico (ST). Lo prendi?
+004000|C'è un portapillole (ST). Lo prendi?
+004800|È chiusa a chiave, non si apre.
+005000|Usata la chiave del pianterreno.
+005800|C'è la mappa del pianterreno. La ricopi?
+006000|C'è la chiave del pianterreno. La prendi?
+006800|È qui che il professor Asuka…
+007000|C'è un rapporto di ricerca. Lo leggi?
+007800|Ci sono due pulsanti. Quale premi?
+008000|È pericoloso aprire qui, adesso.
+008800|Non serve tornare indietro./Cerchiamo la via per il piano di sopra.
+009000|È pericoloso tornare indietro.
+009800|È pericoloso tornare indietro.
+00a000|È pericoloso tornare indietro.
+00a800|C'è la chiave della stanza. La prendi?
+00b000|Un… un diavolo…
+00b800|I diavoli esistevano davvero…
+00c000|È chiusa a chiave, non si apre.
+00c800|Usata la chiave della stanza.
+00d000|C'è la chiave del piano di sopra. La prendi?
+00d800|Ryo…
+00e000|È chiusa a chiave, non si apre.
+00e800|Usata la chiave del piano di sopra.
+00f000|C'è la chiave del balcone. La prendi?
+00f800|È chiusa a chiave, non si apre.
+010000|Usata la chiave del balcone.
+010800|C'è il testamento del professor Asuka,/ma è strappato e quasi illeggibile./Sotto il testamento c'è un diario./Lo leggi?
+011800|Ryo!
+012000|C'è la mappa del balcone. La ricopi?
+012800|C'è la mappa del magazzino. La ricopi?
+013000|C'è il fusibile A. Lo prendi?
+013800|C'è un condensatore. Lo prendi?
+014000|C'è il fusibile B. Lo prendi?
+014800|Ci sono tre alloggiamenti per i pezzi./Per attivare l'energia di riserva/sembra che manchino dei pezzi.
+015800|Ci sono tre alloggiamenti per i pezzi./Per attivare l'energia di riserva/sembra che manchino 2 pezzi.
+016800|Ci sono tre alloggiamenti per i pezzi./Per attivare l'energia di riserva/sembra che manchi 1 pezzo.
+017800|Inserito il fusibile A.
+018000|Inserito il fusibile B.
+018800|Inserito il condensatore.
+019000|È chiusa a chiave, non si apre.
+019800|Le scale sono crollate:/non si può salire di sopra.
+01a000|Fuori dalla finestra è già buio pesto.
+01a800|Il corridoio è invaso dalle ragnatele./Così è impossibile passare.
+01b800|È sbarrata con delle assi/e non si può aprire.
+01c000|C'è un grosso buco nel pavimento.
+01c800|Un grande quadro lasciato lì alla rinfusa.
+01d000|Scatole ammucchiate alla rinfusa.
+01d800|Un tavolo sbarra la stanza. Forse,/accucciandosi, si passa di sotto.
+01e800|Sembra che questa sia la cantina./Ci sono vini d'annata.
+01f000|Sugli scaffali ci sono vari documenti.
+01f800|C'è un orologio a pendolo.
+020000|Gli utensili da cucina sono in ordine.
+020800|C'è una tanica rovesciata./Il tappeto intorno è bruciato/e si sente ancora odore di benzina.
+021800|C'è un macchinario particolare./Non c'è niente di interessante.
+022000|Sembra in cortocircuito. Il cavo/è spezzato e manda scintille.
+022800|C'è una grossa cassa di legno:/non si arriva alla porta là dietro.
+023000|Il mostro ragno non si muove:/ha la pelle ustionata…/Ma non sembra ancora morto…
+024000|C'è il portone d'ingresso./È coperto di ragnatele, non si apre.
+024800|C'è l'entrata del salone./È coperta di ragnatele, non si apre.
+025000|Non c'è niente di interessante./Sono in pensiero per Ryo, al piano di sopra…
+025800|Ci sono attrezzi e arnesi da giardino.
+026000|È sbarrata con assi, non si apre. Da una/fessura in basso si vede il balcone.
+027000|C'è un camino./Sembra che nessuno lo usi da tempo.
+027800|C'è un attestato incorniciato,/forse un premio per l'archeologia.
+028000|C'è una foto del professor Asuka/insieme a una donna straniera.
+028800|C'è appeso uno strano quadro.
+029000|Sono esposte stoviglie pregiate.
+029800|C'è una fila di armadietti./Non c'è niente di interessante.
+02a000|C'è un impianto stereo.
+02a800|Ci sono dizionari e libri di consultazione.
+02b000|I documenti di archeologia/sono archiviati con cura.
+02b800|C'è una fila di armadietti./Non c'è niente di interessante.
+02c000|C'è la statua di un diavolo./Emana una sinistra luce azzurrina…
+02c800|Antichi testi, libri di storia: gli scaffali/sono pieni di volumi di archeologia.
+02d000|Da qui sono sceso,/ma risalire sembra impossibile.
+02d800|La spessa porta d'acciaio è bloccata./Senza corrente non si può aprire.
+02e800|Materiali e documenti di archeologia/lasciati alla rinfusa.
+02f000|Le macerie impediscono di passare.
+02f800|Il corridoio è devastato/e di Ryo non c'è traccia./Ma dove sarà finito?
+030800|Sulla bacheca laggiù c'è una mappa.
+031000|Un'asse con i segni di un fucile./Ryo sapeva dei demoni/e voleva combatterli da solo?
+032000|La statua emana una luce azzurrina./Ryo la chiama la storia dei demoni…
+033000|Quanto sangue…/Dove saranno finiti i passeggeri?
+033800|C'è l'interruttore dei cancelli 1 e 3./Lo premi?
+034000|C'è l'interruttore dei cancelli 2 e 4./Lo premi?
+034800|C'è l'interruttore del cancello 5./Lo premi?
+035000|C'è l'interruttore del cancello./Lo premi?
+035800|C'è l'interruttore del cancello./Lo premi?

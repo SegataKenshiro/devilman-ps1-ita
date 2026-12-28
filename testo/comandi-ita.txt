@@ -1,0 +1,75 @@
+# Spiegazione dei comandi (OPNPRG.BIN): indirizzo|riga|riga...   {tasto} = arancione, _q _x _t _o = quadrato croce triangolo cerchio
+b5814|Akira Fudo
+b5824|Devilman (1)
+b5854|Devilman (2)
+b5834|Avanti
+b5844|Indietro
+b5864|Corsa
+b5874|ESCI
+b5884|Gira a dx
+b5894|Gira a sx
+b58a4|Accucciati
+b58b4|Esamina
+b58c4|Furtivo
+b58d4|Pugno
+b58e4|Salto
+b58f4|Pausa
+b5904|Gira 180°
+b5914|Calcio
+b5924|Oggetti
+b5934|Fendente
+b5944|Onda psi
+b5954|Muta
+b5a44|Annulla
+b5a54|Mappa
+b5a64|Medio
+b5a74|Non usato
+b5a84|{Su} tenuto premuto: spinge gli oggetti|{Direzioni,_q,_x,_t,_o} a ripetizione:|si evita il pericolo
+b5acc|{Giù} due volte: passo indietro|{Direzioni,_q,_x,_t,_o} a ripetizione:|si evita il pericolo
+b5b14|{Destra} due volte: passo a destra|{Direzioni,_q,_x,_t,_o} a ripetizione:|si evita il pericolo
+b5b5c|{Sinistra} due volte: passo a sinistra|{Direzioni,_q,_x,_t,_o} a ripetizione:|si evita il pericolo
+b5ba4|{_x} per appendersi (dove c'è un appiglio)|Tenendolo premuto con le direzioni|ci si sposta restando appesi
+b5bd8|{_t} tenuto premuto con le direzioni:|ci si muove accucciati
+b5c00|{_o} tenuto premuto con le direzioni:|ci si muove in silenzio
+b5c28|{L1}: si gira di 180°
+b5c44|{R1} tenuto premuto con {Su}:|si corre
+b5c88|{START}: pausa e impostazioni vibrazione
+b5ca4|{_q}: esamina (apre porte, sale e scende le scale)
+b5ccc|{SELECT}: schermata degli oggetti
+b5ce8|{Direzioni,_q,_x,_t,_o} a ripetizione:|ci si riprende dallo stordimento
+b5d10|{Su} due volte: passo avanti|{Direzioni,_q,_x,_t,_o} a ripetizione:|ci si riprende dallo stordimento
+b5d64|{Giù} due volte: passo indietro|{Direzioni,_q,_x,_t,_o} a ripetizione:|ci si riprende dallo stordimento
+b5dac|{Destra} due volte: passo a destra|{Direzioni,_q,_x,_t,_o} a ripetizione:|ci si riprende dallo stordimento
+b5df4|{Sinistra} due volte: passo a sinistra|{Direzioni,_q,_x,_t,_o} a ripetizione:|ci si riprende dallo stordimento
+b5e3c|{_q}: pugno / cambia zona|{_q e _x} combinati con il giusto tempismo:|attacchi in serie (combo)
+b5e88|{_x}: calcio (pestone se il nemico è a terra)|(scontro mentale: {_x} ripetuto dà forza)|{_q e _x} combinati: combo
+b5ee0|{_t}: colpo a media distanza|Nemico stordito o a terra, {_t + _o}:|attacco speciale secondo la distanza
+b5f40|{_o}: fendente|Nemico stordito o a terra, {_t + _o}:|attacco speciale secondo la distanza
+b5fa0|{L1}: si gira di 180°
+b5fbc|{R1} tenuto premuto con {Su}:|si corre|{R1} + {Destra}: passo a destra
+b612c|{_x}: calcio (pestone se il nemico è a terra)|{_q e _x} combinati con il giusto tempismo:|attacchi in serie (combo)
+b616c|Nemico stordito o a terra, {_q + _x}:|attacco speciale secondo la distanza
+b61b4|{L2, R2}: mostra la mappa
+b61d0|{L2, R2}: vicino si schiva; da lontano parte|un'onda psichica, guidata con le direzioni|(rilascia a tiro per agganciare il nemico:
+b621c|inizia lo scontro mentale; se rilasci|fuori tiro, l'onda svanisce)
+b6238|{START}: pausa e impostazioni vibrazione
+b6254|{SELECT}: trasformazione
+b6270|{L1}: di norma, si gira di 180°|Se ci sono nemici, aggancia il più vicino|Ripremi per cambiare bersaglio
+b62a4|Comandi di Akira Fudo|Su e giù per leggere le spiegazioni
+b62e8|_o per uscire dalla schermata
+b6304|{SELECT}: annulla la trasformazione
+b6320|Comandi di Devilman|Su e giù per leggere le spiegazioni
+b6370|{_q} + {Su}: colpo in avanzata
+b63ac|{_x} + {Su}: colpo in avanzata
+b63e8|Con il giusto tempismo: combo|{_x} + {Su}: colpo in avanzata
+b6430|{_o} + {Giù}: colpo caricato|{_t} + {_o} + {Giù}: respinge
+b64bc|{_o} + {Giù}: colpo caricato|{_t} + {_o} + {Giù}: squarcia
+b6548|Corsa + {_q}: attacco in movimento
+b657c|Corsa + {_t}: attacco in movimento
+b65b0|{_t} + {_o} + {Giù}: respinge
+b6604|{_t} + {Giù}: respinge|{_t} + {_o} + {Giù}: squarcia
+b6690|{L2, R2}: mappa del luogo attuale
+b66ac|Con abbastanza forza mentale (SP),|{SELECT}: trasformazione in Devilman
+b66d4|_o per tornare alle opzioni
+b66f0|{SELECT}: torna Akira Fudo
+b670c|Questo tasto non si usa

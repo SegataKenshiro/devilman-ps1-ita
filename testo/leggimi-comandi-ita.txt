@@ -1,0 +1,51 @@
+DEVILMAN (PlayStation) - COMANDI MODERNI, PATCH DI PROVA 2
+==========================================================
+(C)2026 Segata Kenshiro Italian Translation
+
+Aggiunge una scelta al menu Option: "Movimento: classico / moderno".
+- classico: i comandi originali, invariati. È l'impostazione di partenza.
+- moderno: la croce indica la direzione sullo schermo e il personaggio va da quella parte. Vale per Akira e Devilman.
+
+Come si applica
+---------------
+Va applicata SOPRA alla traccia 1 GIÀ TRADOTTA in italiano (v1.0), non al disco giapponese e non sopra la prova 1:
+  MD5    @PARTENZA
+Usa lo stesso programma della traduzione. Risultato atteso (stessa dimensione, 184.702.560 byte):
+@RISULTATO
+
+Come si usa
+-----------
+Option > scendi su Controller Descriptions > sinistra o destra cambia il movimento (la voce è scritta subito sotto).
+La scelta viene salvata nella memory card insieme alle altre opzioni. I salvataggi vecchi partono in modalità classica.
+Se tieni premuta una direzione quando cambia l'inquadratura, il personaggio continua dritto finché non cambi direzione.
+
+Cosa cambia in modalità moderna
+-------------------------------
+Akira (capitolo 1)
+- La croce vale anche da accucciato (triangolo), in silenzio (cerchio) e appeso (X).
+- Casse: la direzione verso cui spingi fa avanzare la cassa, di lato o indietro la lasci.
+- Schivate: tieni premuto R2 e i comandi tornano classici, doppio tocco compreso.
+Devilman e Akira nei capitoli 2 e 3
+- Scatto: due tocchi della stessa direzione. Ti muovi sempre in avanti: niente passi di lato o all'indietro.
+- L2 o R2 con una direzione: ti giri da quella parte (onda psichica).
+- Quadrato o X mentre avanzi: colpo in avanzata, da qualunque parte tu vada.
+- Restano come nel manuale: giù + cerchio (colpo caricato) e triangolo + cerchio + giù. Premi i tasti insieme.
+
+Limiti
+------
+- La scelta si fa solo dal menu iniziale, non durante la partita.
+
+Con cosa è stata provata (Mednafen 1.32.1, comandi programmati)
+---------------------------------------------------------------
+- Capitolo 1: otto direzioni in 34 stanze (italiano) e 28 (inglese), tutte giuste. Accucciato, in silenzio, appeso in tre
+  stanze, due casse, schivate con R2. Porte e scale da 99 ingressi: 75 passaggi riusciti; per gli altri 24 il
+  risultato è lo stesso con i comandi classici.
+- Capitolo 2: otto direzioni giuste in 39 stanze su 53 (38 in inglese). In 13 una scena o un agguato blocca il
+  personaggio, e succede anche con i comandi classici; in una (la 1) sono state misurate sette direzioni su otto.
+- Trasformazione con SELECT e ritorno, colpi, onda psichica, un combattimento contro due demoni.
+- Capitolo 3: movimenti e onda; contro Silen che attacca, stesso esito nei due modi. Lo scontro non è stato vinto.
+- Versione TV: direzioni all'inizio dei capitoli 1 e 2, trasformazione compresa.
+- Menu nelle due lingue; salvataggio, riavvio e caricamento sul disco italiano.
+- Modalità classica: stessi movimenti del disco senza questa patch in quattro situazioni.
+NON provati: partita intera, enigmi, vittoria contro i boss, sei stanze del capitolo 1 (7, 17, 18, 27, 29, 30: entrandoci
+direttamente restano nere, anche senza questa patch), console vera, altri emulatori, Delta Patcher e xdelta3.

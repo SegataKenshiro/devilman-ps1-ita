@@ -1,0 +1,95 @@
+# EVEMES.BIN messages, translated from the Japanese
+000000|The stairs are a wreck…/I can't just leave Ryo./Another way to the 2nd floor…?
+001000|Ryo is calling. Let's go back.
+001800|I have to get to Ryo…
+002000|I have to get to Ryo…
+002800|There's a first aid kit (HP). Take it?
+003000|There's a pill case (HP). Take it?
+003800|There's a first aid kit (ST). Take it?
+004000|There's a pill case (ST). Take it?
+004800|It's locked. It won't open.
+005000|Used the 1st floor hallway key.
+005800|There's a map of the 1st floor. Copy it?
+006000|There's the 1st floor hallway key. Take it?
+006800|This is where Professor Asuka…
+007000|There's a research report. Read it?
+007800|There are switches. Which one to press?
+008000|It's dangerous to open this now.
+008800|There's no need to go back./Let's find a way to the 2nd floor.
+009000|It's dangerous to go back.
+009800|It's dangerous to go back.
+00a000|It's dangerous to go back.
+00a800|There's a room key. Take it?
+00b000|A… a devil…
+00b800|So devils really did exist…
+00c000|It's locked. It won't open.
+00c800|Used the room key.
+00d000|There's the 2nd floor hallway key. Take it?
+00d800|Ryo…
+00e000|It's locked. It won't open.
+00e800|Used the 2nd floor hallway key.
+00f000|There's the balcony key. Take it?
+00f800|It's locked. It won't open.
+010000|Used the balcony key.
+010800|Professor Asuka's will is here, but/it's torn and almost unreadable./There's a diary underneath the will./Read it?
+011800|Ryo!
+012000|There's a map of the balcony. Copy it?
+012800|There's a map of the storehouse. Copy it?
+013000|There's fuse A. Take it?
+013800|There's a capacitor. Take it?
+014000|There's fuse B. Take it?
+014800|There are three slots for parts./To start the backup power,/some more parts seem to be needed.
+015800|There are three slots for parts./To start the backup power,/2 more parts seem to be needed.
+016800|There are three slots for parts./To start the backup power,/1 more part seems to be needed.
+017800|Fuse A is in place.
+018000|Fuse B is in place.
+018800|The capacitor is in place.
+019000|It's locked. It won't open.
+019800|The stairs are broken./I can't get to the 2nd floor.
+01a000|It's already pitch dark outside.
+01a800|The hallway is covered in spider webs./There's no way to get through.
+01b800|It's boarded up/and can't be opened.
+01c000|There's a big hole in the floor.
+01c800|A large picture, just left lying here.
+01d000|Boxes, piled up carelessly.
+01d800|A table blocks off the room. Maybe I/can crouch and pass underneath it.
+01e800|This seems to be the wine cellar./There are vintage wines here.
+01f000|The shelves hold all sorts of documents.
+01f800|There's a grandfather clock.
+020000|The cooking utensils are neatly arranged.
+020800|A plastic fuel can has fallen over./The carpet around it is scorched,/and it still smells of gasoline.
+021800|There's some special machinery./Nothing of particular interest.
+022000|It seems to be shorting out. The/cord is cut and throwing sparks.
+022800|There's a large wooden crate./I can't get to the door behind it.
+023000|The spider monster isn't moving./Its skin is badly burned…/But it doesn't seem to be dead yet…
+024000|The front door. It's covered/in spider webs and won't open.
+024800|The entrance to the great hall. It's/covered in webs and won't open.
+025000|Nothing of particular interest./I'm worried about Ryo, upstairs…
+025800|Gardening equipment and tools.
+026000|It's boarded up. Through a small gap/below, I can see the courtyard balcony.
+027000|There's a fireplace. It doesn't look/like it's been used for a long time.
+027800|A framed certificate of merit./It seems to be for archaeology.
+028000|There's a photo of Professor Asuka/together with a foreign woman.
+028800|A strange picture hangs here.
+029000|Expensive-looking tableware is on display.
+029800|A row of lockers./Nothing of particular interest.
+02a000|A row of audio equipment.
+02a800|Dictionaries and reference books.
+02b000|Archaeological materials,/neatly organized and filed.
+02b800|A row of lockers./Nothing of particular interest.
+02c000|There's a statue of a devil./It gives off an eerie, pale blue light…
+02c800|Old documents and history books…/It's packed with books on archaeology.
+02d000|I came down from here, but/climbing back up looks impossible.
+02d800|The thick steel door is locked. Without/power, there's no way to open it.
+02e800|Archaeological materials and/documents, left lying around.
+02f000|Rubble blocks the way to the other side.
+02f800|The hallway is completely destroyed,/and there's no sign of Ryo./Where on earth did he go…?
+030800|There's a map on the board over there.
+031000|A board with shotgun marks on it./Did Ryo know about the demons/and mean to fight them all alone…?
+032000|The statue gives off an eerie blue light./Ryo called it the demons' history book…
+033000|So much blood…/Where did all the passengers go?
+033800|There's a switch that opens gates 1 & 3./Press it?
+034000|There's a switch that opens gates 2 & 4./Press it?
+034800|There's a switch that opens gate 5./Press it?
+035000|There's a switch that opens the gate./Press it?
+035800|There's a switch that opens the gate./Press it?

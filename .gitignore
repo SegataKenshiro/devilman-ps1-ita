@@ -1,0 +1,7 @@
+*.bin
+*.cue
+*.mca
+*.mov
+._*
+.DS_Store
+__pycache__/

@@ -1,0 +1,75 @@
+# Controller descriptions (OPNPRG.BIN)
+b5814|Akira Fudo
+b5824|Devilman (1)
+b5854|Devilman (2)
+b5834|Forward
+b5844|Back
+b5864|Run
+b5874|EXIT
+b5884|Turn right
+b5894|Turn left
+b58a4|Crouch
+b58b4|Examine
+b58c4|Sneak
+b58d4|Punch
+b58e4|Jump
+b58f4|Pause
+b5904|180° turn
+b5914|Kick
+b5924|Items
+b5934|Chop
+b5944|Psy wave
+b5954|Change
+b5a44|Revert
+b5a54|Map
+b5a64|Mid-range
+b5a74|Not used
+b5a84|{Up} held down: push objects|{Directions,_q,_x,_t,_o} pressed rapidly:|escape from danger
+b5acc|{Down} twice: step back|{Directions,_q,_x,_t,_o} pressed rapidly:|escape from danger
+b5b14|{Right} twice: sidestep right|{Directions,_q,_x,_t,_o} pressed rapidly:|escape from danger
+b5b5c|{Left} twice: sidestep left|{Directions,_q,_x,_t,_o} pressed rapidly:|escape from danger
+b5ba4|{_x} to hang (if there's something to grab)|Keep it held and press a direction|to move while hanging
+b5bd8|{_t} held down with the directions:|move while crouching
+b5c00|{_o} held down with the directions:|sneak quietly
+b5c28|{L1}: 180° turn
+b5c44|{R1} held down with {Up}:|run
+b5c88|{START}: pause and vibration settings
+b5ca4|{_q}: examine (open doors, use stairs)
+b5ccc|{SELECT}: item screen
+b5ce8|{Directions,_q,_x,_t,_o} pressed rapidly:|recover when stunned
+b5d10|{Up} twice: step forward|{Directions,_q,_x,_t,_o} pressed rapidly:|recover when stunned
+b5d64|{Down} twice: step back|{Directions,_q,_x,_t,_o} pressed rapidly:|recover when stunned
+b5dac|{Right} twice: sidestep right|{Directions,_q,_x,_t,_o} pressed rapidly:|recover when stunned
+b5df4|{Left} twice: sidestep left|{Directions,_q,_x,_t,_o} pressed rapidly:|recover when stunned
+b5e3c|{_q}: punch / change area|{_q and _x} combined with good timing:|chain attacks (combo)
+b5e88|{_x}: kick (stomp on a downed enemy)|(mental battle: tap {_x} for more power)|{_q and _x} combined: combo
+b5ee0|{_t}: mid-range attack|Enemy stunned or down, {_t + _o}:|special attack depending on distance
+b5f40|{_o}: chop|Enemy stunned or down, {_t + _o}:|special attack depending on distance
+b5fa0|{L1}: 180° turn
+b5fbc|{R1} held down with {Up}:|run|{R1} + {Right}: sidestep right
+b612c|{_x}: kick (stomp on a downed enemy)|{_q and _x} combined with good timing:|chain attacks (combo)
+b616c|Enemy stunned or down, {_q + _x}:|special attack depending on distance
+b61b4|{L2, R2}: show the map
+b61d0|{L2, R2}: dodge when close; from afar, send|a psychic wave, steered with the directions|(release in range to lock on to the enemy
+b621c|and start a mental battle; if released|out of range, the wave disappears)
+b6238|{START}: pause and vibration settings
+b6254|{SELECT}: transform
+b6270|{L1}: normally, 180° turn|With enemies near, lock on to the closest|Press again to change target
+b62a4|Controls for Akira Fudo|Up and Down to read the descriptions
+b62e8|_o to leave this screen
+b6304|{SELECT}: cancel transformation
+b6320|Controls for Devilman|Up and Down to read the descriptions
+b6370|{_q} + {Up}: lunging attack
+b63ac|{_x} + {Up}: lunging attack
+b63e8|With good timing: combo|{_x} + {Up}: lunging attack
+b6430|{_o} + {Down}: charged attack|{_t} + {_o} + {Down}: push away
+b64bc|{_o} + {Down}: charged attack|{_t} + {_o} + {Down}: tear apart
+b6548|Run + {_q}: moving attack
+b657c|Run + {_t}: moving attack
+b65b0|{_t} + {_o} + {Down}: push away
+b6604|{_t} + {Down}: push away|{_t} + {_o} + {Down}: tear apart
+b6690|{L2, R2}: map of the current area
+b66ac|With enough mental power (SP),|{SELECT}: transform into Devilman
+b66d4|_o to return to the OPTIONS
+b66f0|{SELECT}: change back to Akira Fudo
+b670c|This button is not used

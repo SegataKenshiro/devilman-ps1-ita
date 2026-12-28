@@ -1,0 +1,87 @@
+[inventario]
+c4c6c|First aid kit
+c4c7c|Pill case
+c4c8c|Map:|1st floor
+c4cb0|Key:|1st floor
+c4ccc|Key:|room
+c4ce8|Key:|2nd floor
+c4d04|Key:|balcony
+c4d20|Map:|balcony
+c4d3c|Map:|storehouse
+c4d58|Fuse|A
+c4d70|Capacitor
+c4d80|Fuse|B
+c4d98|Exit
+[rapporto]
+EXIT=EXIT
+"Research Report on the Demons"
+From studying the lives of the demons in all
+kinds of books, documents and old records
+from around the world, I believe that demons,
+in order to strengthen themselves, have
+merged again and again with all sorts of living
+things and objects, gaining special powers.
+According to the records of recent demon
+sightings, as far as I could gather them,
+several react sharply to sound and light.
+Much about their nature is still unknown.
+Over the long ages, some among them may
+have been born with destructive power
+on a par with a hydrogen bomb.
+[giorno]
+Day
+[diario1]
+John used to be so attached to me, but
+lately he has started barking at me. Has he
+noticed the change in my body?
+Today I remember only about two hours
+of the whole day. What on earth
+am I doing the rest of the time…?
+It frightens me just to think about it.
+[diario2]
+John keeps on barking.
+Is it because I haven't fed him for so long?
+John is barking again.
+I have to feed him.
+[diario3]
+…What a noisy dog.
+Ah, I can't stand the noise.
+What that dog needs, more than food,
+is a good dose of punishment.
+[diario4]
+The punishment must have worked: quiet at last.
+I'm tired of birds and dogs.
+Next, something bigger…
+If I cut off Ryo's head too, like John's,
+he'd surely listen to me better.
+I can't wait for Ryo to come home.
+[pensieri]
+I have to get to Ryo…
+Ryo is calling. Let's go back.
+…I'll get outside… The front door was…
+Webs are holding the front door shut.
+Another way outside…
+No, I really can't leave
+Ryo behind!
+Let's go to the second floor.
+[titoli]
+Chapter 1|Akira Fudo
+Chapter 2|Devilman
+Chapter 3|Silen
+The End
+[avviso]
+This game contains
+violent scenes and
+disturbing images
+[silen]
+#Silen#, the beautiful, cruel demon,
+is waiting for you.
+Try to earn a rank of "#A#" or higher
+in the comic version!
+[si]
+YES
+[giornale]
+Mysteries everywhere
+Bodies as if eaten by wild beasts
+IN PIECES!?
+Sea accident: still no trace

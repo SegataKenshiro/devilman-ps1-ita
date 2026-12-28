@@ -1,0 +1,66 @@
+# Staff roll: people's names stay in Japanese (readings not verifiable)
+3b14|Planning
+3b40|Chief
+3b60|Main
+3ba8|Support
+3bb8|programmer
+3be8|graphic
+3bf8|designer
+3cd0|©2000 Go Nagai/Dynamic Planning/©BANDAI 2000
+3ce0|Executive
+3cf0|producer
+3d70|Original work
+3d90|Cast
+3da0|Akira Fudo
+3dbc|Devilman
+3dec|Ryo Asuka
+3e0c|Miki Makimura
+3e2c|Susumu
+3e4c|Susumu's
+3e64|mother
+3e84|Sacchan
+3eb4|Tare
+3ed4|Agwel
+3ef4|Kaim
+3f14|Gelmer
+3f34|Jinmen
+3f54|Silen
+3fb4|CG movies
+3fe4|Sound
+4004|Supervision
+4014|Dynamic Planning
+4024|Planning cooperation
+4064|(Dynamic Planning)
+4074|Voice
+4084|director
+40a4|Cooperation
+40b4|Tohokushinsha
+40c4|Aoni Pro.
+40d4|Arts Vision
+40e4|81 Produce
+40f4|Ezaki Pro.
+4104|Osawa Office
+4114|Haikyo
+4124|Baobab
+4134|Theme song
+4144|"Devilman no uta"
+4154|Lyrics
+4174|Music
+4194|Vocals
+41b4|"Kyo mo dokoka de
+41c4|Devilman"
+41e4|(Nippon Columbia
+41f4|- Asahi Sonorama)
+4204|Marketing
+4234|Special
+4244|thanks
+4264|(Dynamic
+4274|Production)
+42e4|Produced by
+42f4|Bandai
+4314|Zan
+4344|(Sepia Co.,
+4354|Ltd.)
+4394|Kodansha
+43b4|Visual
+43c4|Works

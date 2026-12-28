@@ -1,0 +1,87 @@
+[inventario]
+c4c6c|Kit medico
+c4c7c|Portapillole
+c4c8c|Mappa|pianterreno
+c4cb0|Chiave|pianterreno
+c4ccc|Chiave|stanza
+c4ce8|Chiave|piano di sopra
+c4d04|Chiave|balcone
+c4d20|Mappa|balcone
+c4d3c|Mappa|magazzino
+c4d58|Fusibile|A
+c4d70|Condensatore
+c4d80|Fusibile|B
+c4d98|Esci
+[rapporto]
+EXIT=ESCI
+"Rapporto di ricerca sui demoni"
+Studiando libri, documenti e cronache di
+tutto il mondo sulla vita dei demoni, ritengo
+che essi, per rafforzarsi, si siano fusi più e più
+volte con esseri viventi e oggetti di ogni tipo,
+acquisendo così dei poteri speciali.
+Secondo i dati che ho potuto raccogliere
+sui demoni comparsi di recente, alcuni di
+loro reagiscono con prontezza a suoni e luci.
+Sulle caratteristiche dei demoni restano
+ancora molti punti oscuri.
+Nel corso dei secoli, forse, tra i demoni
+sono nati esseri con una forza distruttiva
+pari a quella di una bomba all'idrogeno.
+[giorno]
+Giorno
+[diario1]
+John, che mi era così affezionato, da un po'
+abbaia contro di me. Si è forse accorto
+che il mio corpo sta cambiando?
+Oggi ricordo soltanto due ore dell'intera
+giornata. Che cosa faccio
+per tutto il resto del tempo…?
+Mi fa paura anche solo pensarci.
+[diario2]
+John continua ad abbaiare.
+Forse perché non gli do da mangiare da tempo?
+John sta abbaiando di nuovo.
+Devo dargli da mangiare.
+[diario3]
+…Che cane rumoroso.
+Ah, fa un baccano insopportabile.
+A quel cane, più che il cibo, serve
+una bella dose di castigo.
+[diario4]
+Il castigo ha funzionato: finalmente tace.
+Di uccelli e cani ormai sono stufo.
+Adesso voglio qualcosa di più grosso…
+Se tagliassi la testa anche a Ryo, come a John,
+diventerebbe di certo più ubbidiente.
+Non vedo l'ora che Ryo torni a casa.
+[pensieri]
+Devo andare da Ryo…
+Ryo mi chiama, torniamo indietro.
+…Scappiamo fuori… L'ingresso era…
+Le ragnatele bloccano il portone.
+Un altro modo per uscire…
+No, non posso andarmene
+senza Ryo!
+Andiamo al piano di sopra.
+[titoli]
+Capitolo 1|Akira Fudo
+Capitolo 2|Devilman
+Capitolo 3|Silen
+Fine
+[avviso]
+Questo gioco contiene
+scene violente e immagini
+impressionanti
+[silen]
+#Silen#, demonessa bella e crudele,
+ti sta aspettando.
+Cerca di ottenere il grado "#A#" o più
+nella versione a fumetti!
+[si]
+SÌ
+[giornale]
+Misteri ovunque
+Cadaveri come sbranati da belve
+A PEZZI!?
+Naufragio: ancora nessuna traccia

@@ -1,0 +1,52 @@
+DEVILMAN (PlayStation) - MODERN CONTROLS, TEST PATCH 2
+======================================================
+(C)2026 Segata Kenshiro Italian Translation
+
+Adds a choice to the Option menu: "Movement: classic / modern".
+- classic: the original controls, unchanged. This is the default.
+- modern: the d-pad is the direction on screen and the character goes that way. Works for Akira and Devilman.
+
+How to apply
+------------
+Apply it ON TOP OF track 1 ALREADY TRANSLATED into English (v1.0), not to the Japanese disc and not on top of test 1:
+  MD5    @PARTENZA
+Use the same program as for the translation. Expected result (same size, 184,702,560 bytes):
+@RISULTATO
+
+How to use
+----------
+Option > move down to Controller Descriptions > left or right changes the movement (the entry is written right below it).
+The choice is saved to the memory card with the other options. Older saves start in classic mode.
+If you hold a direction while the camera angle changes, the character keeps going straight until you change direction.
+
+What changes in modern mode
+---------------------------
+Akira (chapter 1)
+- The d-pad also works while crouching (Triangle), sneaking (Circle) and hanging (X).
+- Crates: the direction you are pushing moves the crate; sideways or back lets go of it.
+- Dodges: hold R2 and the controls go back to classic, double taps included.
+Devilman, and Akira in chapters 2 and 3
+- Dash: tap the same direction twice. You always move forwards: no side steps or back steps.
+- L2 or R2 with a direction: you turn that way (psychic wave).
+- Square or X while moving: advancing attack, whichever way you are going.
+- Same as in the manual: Down + Circle (charged attack) and Triangle + Circle + Down. Press the buttons together.
+
+Limits
+------
+- The choice is available only from the main menu, not during play.
+
+What was tested (Mednafen 1.32.1, scripted input)
+-------------------------------------------------
+- Chapter 1: eight directions in 34 rooms (Italian) and 28 (English), all correct. Crouching, sneaking, hanging in three
+  rooms, two crates, dodges with R2. Doors and stairs from 99 entrances: 75 went through; for the other 24 the
+  result is the same with the classic controls.
+- Chapter 2: eight directions correct in 39 rooms out of 53 (38 in English). In 13 a scene or an ambush locks the
+  character, and the same happens with the classic controls; in one (room 1) seven directions out of eight were measured.
+- SELECT transformation and back, attacks, psychic wave, one fight against two demons.
+- Chapter 3: movement and wave; against an attacking Silen, same outcome in both modes. The fight was not won.
+- TV version: directions at the start of chapters 1 and 2, transformation included.
+- Menu in both languages; save, restart and load on the Italian disc.
+- Classic mode: same movements as the disc without this patch in four situations.
+Crouching, crates, hanging, doors, stairs and the demon fight were tested on the Italian disc; the controls code is the same.
+NOT tested: a full playthrough, puzzles, winning boss fights, six chapter 1 rooms (7, 17, 18, 27, 29, 30: entered directly
+they stay black, even without this patch), real hardware, other emulators, Delta Patcher and xdelta3.

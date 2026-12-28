@@ -1,0 +1,258 @@
+# Chapter 2 (DEV / DEVT up to 253), translated from the Japanese
+0 Susumu, it's getting late. Let's go home.
+1 When I go home, Mama hurts me.
+2 She used to be nice. But lately…
+3 Someday soon Mama's going to kill me.
+4 N-no way!
+5 If I go home before Papa gets back, she'll kill me.
+6 Susumu?
+7 Mama!
+8 Susumu, let's go home.
+9 You were so late, Mama got worried.
+10 What's wrong, Susumu? Dinner's ready.
+11 Ma'am, please don't hurt Susumu.
+12 Hurt Susumu? Don't be silly.
+13 It's okay, Tare.
+14 Susumu? Papa's home early today, for once.
+15 Really? Then I'll go home.
+16 Thanks, Tare. Bye-bye.
+17 I'm home, Papa!
+18 Papa, where are you? Papa!
+19 Where are you, Papa?!
+20 Did you really think Papa would be home that early?
+21 You told strangers about Mama, didn't you?
+22 Mama hates children who talk too much!
+23 I'm home! I'm back.
+24 Papa!
+25 Papa, Mama… Mama's trying to…!
+26 What about Mama?
+28 People close to us vanish. |3.6| Someone who was human until yesterday has turned into a demon today. |11| While humans refuse to accept that demons exist, |16.5| the demons will creep up unnoticed, like shadows… |22.5| …and kill them.
+29 I wonder why Susumu said that. His mom seems so nice…
+30 Is something wrong, Tare?
+31 Oh, it's nothing.
+32 Oh yeah, the other day Miki said |3.4| Akira's gotten so strong lately, and she thinks he's great.
+33 What?! Akira is MY boyfriend!
+34 Hey, Tare! I never said anything like that!
+35 But Miki's turning red.
+36 So you do like Akira!
+37 Tare!
+38 Akira, listen to this! Tare keeps…
+39 Demons…
+40 Hey, are you listening?
+41 Honestly, with such a scary face… What article are you reading?
+42 There have been so many awful incidents lately, haven't there?
+43 Just the other day, in our neighborhood…
+45 Hey! Look outside! We've passed the last station! |4| The line ahead should still be under construction!
+47 Damn! Was I knocked out?
+48 A normal person would be dead.
+49 Where is everyone?
+50 Miki!
+51 Tare!
+52 Sacchan!
+53 Miki!
+54 That's not Miki…
+55 A demon!
+56 Without weapons, humans are supposed to be weak creatures that can't do a thing.
+57 You're no ordinary human.
+58 Hmph. Without weapons, humans are weak and can't do a thing?
+59 Let me show you |3| what that human power is like.
+60 Come on!
+61 Is this accident their doing, too?
+63 Huh? Miki!
+64 Are you all right?
+65 My friends…
+66 Stay here and don't move. I'll go check further in.
+67 Are you all right?
+68 Nooo! A monster! Stay away, stay away!
+69 This is horrible. It's hell on earth.
+70 Here, too…
+71 Isn't there anything I can do?
+72 Did you see that one just now? That's the demon who buried these people alive.
+73 Unless you defeat them all…
+74 …you won't be able to save these people.
+75 Ryo!
+76 Why are you here?
+77 Come to think of it, I haven't told you yet.
+78 Ever since the day you merged with the devil…
+79 …I've gained a strange power of my own.
+80 For some reason, I can tell when you're in danger.
+81 Maybe it's something like telepathy or precognition.
+82 So you have a power…
+83 Fudo, become Devilman and defeat the demons.
+84 I'll take care of the people you save. All right?
+85 The demon's main body seems to be further ahead.
+86 Even with your extraordinary strength, |2.8| watch out for the demons' mental attacks.
+87 Then again, Devilman's mental strength is no ordinary thing either.
+88 Anyway, don't let your guard down.
+89 H-help me!
+90 Does it hurt? Suffer, suffer! Slowly savor |5.5| the terror of dying, unable to move.
+91 I've found you! Is this your doing?
+92 Hm? A human, coming here on his own? What a surprise.
+93 Interesting. Follow me.
+94 I've found you! Is this your doing?
+95 Amon?! Why are you…?
+96 I'm not Amon.
+97 I'm Devilman.
+98 I see, so a human took over your body.
+99 You've forgotten your pride as a hero of the demon tribe. |4.5| Traitor, I'll give you your punishment!
+100 Follow me!
+101 I, Agwel, messenger of hell, will guide you to the depths of the earth.
+102 You'll never leave this place alive! |5| Be crushed and die!
+103 It seems I'm the one who's been shown the way to hell. |7| My thanks to you.
+104 I'll be waiting for you in hell.
+105 Heh. A date with you in hell? No thanks.
+106 Let's go!
+107 Are you all right?
+108 There's a pulse, and he's breathing. No visible injuries. |4.2| He just seems to be unconscious. Let's contact headquarters.
+109 Headquarters, come in. |2.2| We've found one survivor a short way from the accident site. |7| Immediately…
+112 What's wrong? Come in! What happened?
+113 Nothing to report.
+114 Fudo, the man who attacked you was only being controlled by the demons!
+115 If you go all out, a human will die easily.
+116 Knock him out, and make him spit up the water that controls him.
+117 Fudo, the man who attacked you is only being controlled by the demons.
+118 Knock them out like you just did, and make them spit up that water.
+119 That's it, Fudo. With your sharpened senses, try to feel |4.5| how many people are around here.
+120 You should be able to tell.
+121 Besides us, five people.
+122 Besides us, six people.
+123 Besides us, seven people.
+124 Besides us, eight people.
+125 Save those people!
+126 Tare!
+128 Agwel…
+129 Even a child this small…
+130 I won't forgive you!
+131 Heh heh heh. Is your body that small once you've lost your water?
+132 Show me what you can do with that body.
+133 Well? What's wrong?
+134 You're powerless. Without the water, you can't do a single thing.
+135 I'll make you pay.
+136 Hm? What is this presence?
+137 It's like a demon, but a little different. I sense great power.
+138 So this is why the presences of Agwel and Gelmer have weakened?
+139 Then let's go and take a look.
+140 Slowly, but…
+141 …someone with great power is coming closer.
+142 I don't know why, but my instincts are telling me.
+143 The devil's blood flowing through my body…
+144 …is stirring with the joy of battle.
+145 So you're the Devilman who took over the body of Amon, hero of the demon tribe.
+146 You're hardly worth my time, |4| but if it's an order from the demon king Zenon, so be it.
+147 I, Zan, one of the hundred demon generals, will deal with you myself.
+148 You defeated my shadow. Not bad.
+149 But with power like that, you're hardly worth |3.5| the demon king Zenon's concern.
+150 Die, Devilman.
+151 |5.2| Devilman, even with that extraordinary body of yours, |10.2| before Psycho Jenny's mental attack you're no more than a baby!
+152 Are you all right? Fudo! Fudo!
+153 Ryo, what was I…
+154 Oh, I remember. I was surrounded by demons…
+155 Ryo, where are the demons?
+156 The demons around you were already dead when I got here.
+157 Why? They could have killed me.
+158 And who could have done this to the demons…?
+159 I don't know, either. But I'm just glad you're alive.
+160 A devil's life force really is amazing.
+161 Looks like there's no need to worry anymore.
+162 Even as we speak, there may be more victims.
+163 And I'm worried about Miki and Sacchan.
+164 Fudo.
+165 It may sound contradictory, but…
+166 …I don't want to put you in any more danger.
+167 Yeah. But I'm the only one who can do it, right?
+168 Don't die.
+169 Ah!
+170 Besides me, there are others the monster took… They're still over there!
+171 Akira! |3| Akira!
+172 Sacchan!
+173 Akira…
+174 I…
+175 I'm dead!
+177 Dead? Sacchan, what do you mean, dead?
+178 I was scared. It hurt.
+179 It bit off my arms and tore my body apart… |5.8| and blood came spurting out.
+180 I can't live with Mama anymore.
+181 And I can't play with Papa.
+182 I can't even say goodbye to all my friends.
+183 And I'll never see you again, Akira…
+184 I still wanted to live!
+185 I wanted to live more, so much more!
+186 Sacchan!
+188 It hurts…
+189 Help us!
+190 I don't want to die.
+191 It hurts!
+192 Nooo!
+193 Murderer!
+195 Mom!
+197 It hurts…
+198 Help me!
+199 I don't want to die.
+200 It hurts!
+202 Murderer!
+204 Papa!
+206 So you're the one who got rid of Agwel and Gelmer.
+207 I've found you.
+210 How do you like the beautiful shell of the great Jinmen?
+211 When I eat a human, each plate of my shell |5| takes on the face of the one I ate.
+212 The grudges of those I've eaten rise to the surface of the shell on my back.
+213 Akira…!
+214 I've never hated you demons as much as I do now.
+215 Playing the hero who protects humans, are you?
+216 Hate me, hate me, hate me all you like!
+217 To a demon, being hated is an honor.
+218 The stronger you are, the more you're hated.
+220 I won't forgive you!
+222 You killed him.
+223 Look how he suffers.
+224 You killed a human, didn't you?
+225 What a cruel fellow you are.
+226 These ones are as good as still alive, you know.
+227 They may be part of my shell, but they still have their own minds.
+229 Stop it!
+230 Don't kill me!
+232 You've killed another human.
+233 Compared to you, I'm a good fellow.
+234 After all, I only ate them. |4.5| To you humans, eating living things isn't wrong.
+235 Isn't that so?
+236 But killing living things is wrong. Right? |7| That's why I ate them without killing them.
+237 The ones I've eaten are lucky, aren't they?
+238 Stop it!
+239 Don't kill me!
+240 Help!
+241 I don't want to die!
+242 You've damaged my shell and sacrificed three humans. |5.8| Just to defeat me, three of them!
+243 Whatever state they're in, |5| isn't a human life just as precious?
+244 Can you really say you're protecting humans like that?
+245 You're a murderer! Go on, kill some more! |5.5| Kill more and more humans!
+246 Help me!
+247 No! I don't want to die!
+248 Akira, kill him! |3.6| I'm already dead. Don't mind me! |8.4| I'm dead!
+249 Sacchan…
+250 Stop! If you kill me, this girl on my shell dies, too! |6| Is that all right? She'll die, too!
+251 But you'll die as well!
+252 Sacchan…
+253 After this… can I really say |4| that I'm protecting mankind?
+255 Miki.
+256 Stay away! Monster!
+258 Miki!
+259 If you don't save her soon, this woman will die.
+260 But unless you kill us, you can't get her out of there.
+262 I meant to wait for you in hell, but with so many bad people in the world, |5.8| hell was full, and they sent me back. |11| "You're too early," they said.
+263 Who did you call powerless?
+265 With the power of Agwel and Gelmer, I've been reborn.
+266 And luckily, in this merged body, |4| all three of our minds still remain.
+267 Th-that's impossible!
+268 Surely you haven't forgotten that demons have the power to merge.
+269 Enjoy the powers of all three of us to the fullest!
+270 If you don't save her soon, that woman really will die.
+271 This isn't the end.
+272 It's only the beginning.
+274 They're almost here…
+276 Miki…
+277 Fudo!
+278 It's all over.
+279 Yeah. The demons' presence is gone, too.
+280 A rescue team is here. We can leave the rest to them.
+281 The runaway subway, thought to be an accident, was a scheme set up by the demons. |6.4| This incident proved that Devilman, Akira Fudo, |11.4| is the only means of standing against the demons. |16.2| But for the two of us, it was only the very beginning of the battle with the demon tribe. |25.4| Later, the incident was reported as an accident caused by faulty maintenance… |33.6| …and all memory of the demons vanished from the survivors' minds.
+282 That year, humans were gradually being turned into demons. |5.8| Secretly, without anyone knowing, the demons were advancing into the human world.

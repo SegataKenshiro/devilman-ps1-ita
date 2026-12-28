@@ -1,0 +1,24 @@
+What was tested (Mednafen 1.32.1 on a Mac, scripted input)
+----------------------------------------------------------
+On this all-in-one disc:
+- Boot in English; Option menu with all the new rows, language switched ten times in a row, controller descriptions in Italian,
+  leaving with X and with Circle.
+- Beginning of the three chapters in Italian and English; TV version: chapter 1 in Italian, chapter 2 in English.
+- Every inventory item and the TV version staff roll in both languages; final screen in Italian.
+- After the ending, with Italian and modern controls, the game goes back to the title and both choices are kept.
+- Memory card: save, restart and load in Italian/modern; an English/classic save loaded after choosing Italian.
+- Modern controls, eight directions: correct in 28 rooms of chapter 1 (Italian and English) and in all 53 rooms of chapter 2
+  reachable through doors (Italian), including the arenas of Zan, Jinmen and the final battle. Where there are enemies the test
+  used a cheat to lock health; the character does not respond while being hit. The bosses were not beaten this way.
+- Fights played by an automatic player (chapter 2, real health, starting psychic energy raised to the level that allows the
+  transformation): against ordinary demons, out of 14 fights, 9 won and 1 lost with modern controls, 7 won and 1 lost with
+  classic ones; the others were not over when time ran out. Against bosses it always lost, with both control types.
+- Classic controls: same movements as the disc without the modern controls, step by step, in two situations (chapter 1 and chapter 2).
+- 28 voice clips of the TV version were stored twice on the disc: they are now read from the identical copy, and the space freed
+  holds the second language. Each one was triggered in the game: the data loaded is the original data.
+- All files of both languages compared with those of the single-language working versions; CD error-correction codes (EDC/ECC) valid.
+Tested only with the single-language working versions, which have the same texts and the same controls code: all rooms with examinable spots, final
+battles, crates, ledges, doors and stairs, transformation.
+NOT tested: a full playthrough, puzzles, the ending of chapter 1, the TV version endings, real hardware, a burned CD, other
+emulators, Delta Patcher and xdelta3 (the patch was verified with a purpose-built patcher).
+If the game freezes or graphics look broken, please report the exact spot, the language and the controls selected.

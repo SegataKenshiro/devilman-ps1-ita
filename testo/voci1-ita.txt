@@ -1,0 +1,250 @@
+# Capitolo 1 (voci AKR). "|" cambia pagina, "|6.7|" cambia pagina a quel secondo. Righe assenti = grida senza parole.
+0 Mio padre è morto.
+1 Si è suicidato.
+2 Si è cosparso di benzina e si è dato fuoco.
+3 Cosa?
+4 Il professor Asuka…
+5 Il cadavere carbonizzato di mio padre…
+6 …pesava il doppio di quando era vivo.
+7 Mio padre ha lasciato un'eredità.
+8 Un'eredità spaventosa.
+9 Akira Fudo.
+10 Voglio che anche tu riceva l'eredità di terrore lasciata da mio padre.
+11 Spinto dalle strane parole di Ryo, il mio migliore amico, mi recai a villa Asuka. |6.6| Non sapevo che lì mi attendevano fatti che avrebbero stravolto il mio destino.
+12 Prima che tu riceva l'eredità…
+13 …c'è una cosa che voglio mostrarti.
+14 Vieni.
+15 Che cosa ti sembra?
+16 Un… un diavolo!
+17 I primi abitanti della Terra: i demoni. Cioè i diavoli.
+18 Fudo, mettiti questa in testa.
+19 Senza indossarla, non puoi capire il perché del suicidio di mio padre.
+21 Non toglierla! Guarda!
+22 Guarda bene!
+23 Quello è il mondo dei diavoli!
+25 Diavoli a non finire, in uno scenario infernale da gelare il sangue. |6.9| Era la storia della forza. Debolezza voleva dire morte: |12.5| una storia in cui solo i forti sopravvivevano. |17.2| Un inferno. Era davvero la visione dell'inferno. |23.6| E a me pareva che si svolgesse proprio davanti ai miei occhi.
+26 Come noi umani ci siamo dotati di armi, i demoni si sono dotati del potere di fondersi.
+27 Nel corso di migliaia, decine di migliaia di anni, |4.2| devono essersi mutati in mostri dai poteri che noi umani non possiamo immaginare.
+28 Per un animo mite come il tuo, forse è stato troppo forte.
+29 I diavoli esistevano davvero…
+30 L'era glaciale che colpì d'un tratto la Terra fermò la storia dei demoni.
+31 Ma i demoni imprigionati nei ghiacci, dopo decine di migliaia di anni, |5.6| stanno per risvegliarsi, oggi.
+32 Per riprendersi la Terra dagli esseri umani.
+33 Bugie! Come fai a esserne così sicuro?
+34 Lo sappiamo perché mio padre ha sacrificato il suo corpo.
+35 Per sondare la mente dei demoni, mio padre si è fuso con uno di loro.
+36 Il testamento e il diario mi hanno rivelato tutto.
+37 Perché mio padre ha dovuto morire…
+38 …e anche l'unico modo per combattere i demoni.
+39 È questa l'eredità che ci ha lasciato.
+40 È questa, dunque, l'eredità di terrore?
+41 Sì, proprio questa. Vieni, è nel sotterraneo.
+43 Un demone!
+44 È… è questo un demone?
+46 Perdonami, Fudo. Ti ho trascinato in questa storia.
+47 Ma, a parte te, per me sono tutti nemici. |4.4| L'unico essere umano di cui mi fido sei tu, Akira Fudo. Cerca di capirmi.
+48 Ryo…
+49 Andiamo.
+51 Fudo!
+52 Fudo, qui lo attiro io. Tu intanto scappa.
+53 Scappa, presto!
+55 Arriva, Fudo!
+56 Gli unici umani a sapere dei demoni siamo ancora soltanto noi!
+57 L'hanno fiutato e ci aspettavano al varco per eliminarci. Scappa, presto!
+58 Scappa, presto, Fudo!
+60 Ryo starà bene?
+61 Co… cosa c'è?
+62 Ah, è un gatto. Che spavento.
+63 Buono, buono. Ti sei perso anche tu, come me?
+64 Ehi, che ti prende all'improvviso?
+66 Vieni, scappiamo!
+67 Un vicolo cieco! È finita, non ho scampo.
+68 Almeno tu, scappa via di qui.
+69 La mia vita finisce qui?
+70 Fiuu… per un pelo.
+71 Quello sparo… Ryo? Ryo sta bene?
+72 Sai che mio padre era un archeologo, vero?
+73 Sì. È un archeologo famoso.
+74 Accadde quando mio padre andò a studiare delle rovine maya.
+75 Mentre esplorava la giungla vicina, scivolò in una buca nascosta dai cespugli.
+76 In superficie era solo un piccolo foro, ma dentro era incredibilmente profonda.
+77 Mio padre scivolò giù, sempre più giù, lungo il pendio.
+78 E sul fondo della buca trovò una cosa strana.
+79 Guarda.
+80 Che cosa ti sembra?
+81 Un… un diavolo!
+82 È proprio l'immagine che gli uomini hanno del diavolo.
+83 L'hanno fatta gli uomini antichi?
+84 No, non potevano farla gli uomini: non c'erano ancora.
+85 Era in uno strato precedente al Pleistocene, cioè all'era glaciale.
+86 Però non sembra una cosa formatasi da sola.
+87 Esatto. È stata fatta da qualcuno.
+88 Eh? E come? Gli uomini non c'erano, no?
+89 E se l'avesse fatta qualcosa che non è umano?
+90 Qualcosa che non è umano…
+91 I primi abitanti della Terra: i demoni. Cioè i diavoli.
+92 I demoni, che non hanno scrittura, hanno impresso i ricordi in questa materia.
+93 Questa statua è il libro di storia dei demoni.
+94 Conosci un libro che si chiama Divina Commedia, di Dante?
+95 No.
+96 L'ha scritto Dante, un poeta italiano del XIII secolo.
+97 Descrive il viaggio di Dante attraverso Inferno, Purgatorio e Paradiso.
+98 Vi si racconta che nel punto più basso dell'Inferno |4.2| c'è un diavolo prigioniero del ghiaccio.
+99 Nel gelo terribile, Lucifero, re gigantesco dalle ali di pipistrello, |5| soffre immobile, immerso nel ghiaccio fino al petto.
+100 Questa storia non ti fa pensare a niente?
+101 Che Dante l'abbia visto davvero, o che i demoni siano finiti nel ghiaccio |5.2| per un'era glaciale o qualcosa di simile.
+102 Sì. I demoni furono imprigionati nel ghiaccio.
+103 E sono sopravvissuti in letargo.
+104 Quelli delle terre disgelate si risvegliarono e diedero origine alle leggende sui diavoli.
+105 Ma la gran parte dei demoni è ancora nel ghiaccio.
+106 E dove sono le prove?!
+107 Non ci sono fossili.
+108 Se i demoni si fossero estinti, dovremmo trovarne i fossili, come per i dinosauri.
+109 I demoni imprigionati nel ghiaccio, dopo decine di migliaia di anni…
+110 …stanno per risvegliarsi, oggi.
+111 Per riprendersi la Terra dagli esseri umani.
+112 Una mattina il mio canarino era morto, col corpo squarciato.
+113 Fu l'inizio di tutto.
+114 Poi toccò a John, il mio cane: lo trovai morto, senza testa.
+115 Era stato mio padre a fare tutto.
+116 Non sapevo ancora dei demoni e il cambiamento di mio padre mi lasciava solo sgomento.
+117 Mio padre diventava sempre più feroce. E alla fine, perfino me…
+118 Non… non dirmi che…!
+119 Si accorse che stava per uccidere suo figlio…
+120 …capì che non poteva più frenare la mente del demone…
+121 …e decise di uccidersi prima di diventare un demone anche nell'animo.
+122 Finché gli restava un cuore umano.
+123 Con le ultime forze della sua volontà…
+124 …mi ha lasciato tutte le sue ricerche sui demoni.
+125 La cosa più terribile è che la gente non ammette l'esistenza dei demoni.
+126 Se dicessi di mandare l'esercito al Polo Sud contro i diavoli, che succederebbe?
+127 Mi prenderebbero per pazzo.
+128 Finché gli uomini non ci credono, i demoni si avvicineranno furtivi come ombre |5| e li uccideranno.
+129 Ah, tu sei quello di prima!
+130 Ehi, stai bene! Te la sei cavata, eh?
+131 Su, vieni qui.
+132 Eh? Che c'è? Sei ferito e non riesci a camminare?
+133 Non è possibile…
+134 È… è questo il potere dei demoni di cui parlava Ryo. La fusione!
+135 Quel mostro si muove in modo del tutto diverso da prima.
+136 Ho capito: fondendosi con il gatto, ha compensato i suoi punti deboli.
+137 A terra, Fudo!
+138 Per mio…
+139 Per mio padre!
+140 Crepate, demoni!
+141 Ryo…
+142 Guarda quello.
+143 È infilzato e non può muoversi, eppure agita gli arti che gli restano |4.8| per continuare a lottare.
+144 Che istinto di lotta, che forza vitale spaventosa.
+145 Presto, Fudo, al sotterraneo.
+146 Andiamo.
+147 Non si apre.
+148 Solo da qui si arriva alla stanza dell'eredità.
+149 Se usassi il fucile come prima…
+150 Niente da fare. Questa porta è di acciaio spesso.
+151 Non c'è un altro modo per aprirla?
+152 Giù per queste scale, nel sotterraneo, c'è un generatore.
+153 Con la tensione al massimo forse si apre. Andiamo a vedere?
+155 Ryo, stai bene?
+156 Sì, più o meno.
+157 Per poco non ci lasciavo la pelle.
+158 Ryo, con quella ferita non puoi. Aspettami qui, vado io.
+159 Scusami. Fa' attenzione, Fudo.
+160 È questo?
+161 Grazie, Fudo. Perdonami.
+162 Questa è l'ultima occasione per rifiutare l'eredità di mio padre.
+163 Che fai?
+164 Andiamo, Ryo.
+166 Ryo!
+167 Fudo, andiamo.
+169 Akira Fudo, presto!
+170 Per me è finita!
+171 Bene, buttati là dentro!
+172 Ryo, voglio che tu me lo dica chiaramente.
+173 Hai detto che l'eredità di terrore è l'unica via per combattere i demoni.
+174 Esatto.
+175 Mostri con poteri sovrumani… Non possono esserci tanti modi di combatterli.
+176 Tranne uno.
+177 L'avevi capito?
+178 Sapevi cosa significa, eppure…
+179 …hai detto che avresti accettato?
+180 Perdonami, Fudo.
+181 L'unico modo per combattere i demoni…
+182 …è diventare noi stessi dei demoni.
+183 È proprio un'eredità di terrore.
+184 Sì, è così.
+185 Mio padre ci ha lasciato una cosa mostruosa.
+186 Ryo, allora tu saresti, in un certo senso…
+187 …il re Enma, il giudice che mi spedisce all'inferno.
+188 Già.
+189 Andiamo, Enma. Apri le porte dell'inferno.
+190 Ryo, ma questo…
+191 Non… non può essere…
+192 È finita. Ormai è tutto finito.
+193 Ma che sta succedendo? Spiegamelo, Ryo.
+194 Il rito per evocare i diavoli, necessario per fondersi con un demone.
+195 Il sabba.
+196 Il sabba?
+197 Un rito che aiuta gli uomini a liberarsi della ragione.
+198 I demoni si fondono con ogni cosa e ogni essere. Perché con l'uomo è così difficile?
+199 Per ciò che, fra gli animali, solo l'uomo possiede.
+200 Quello che ci fa vivere da esseri umani.
+201 La ragione.
+202 È questa che i demoni non sopportano.
+203 Allora un uomo può fondersi con un demone solo quando abbandona la ragione?
+204 Sì. Ma ormai è finita.
+205 I demoni hanno scoperto questo posto, ci hanno preceduti, |3.4| hanno ucciso la gente che avevo chiamato e distrutto il rito.
+206 Forse qualcuno si è già fuso con un demone.
+207 Allora potrebbe essere diventato il Devilman che vogliamo diventare noi.
+208 No, impossibile.
+209 Avevo chiamato solo dei teppisti che non sapevano niente.
+210 Anche fondendosi, si farebbero rubare il corpo dal diavolo.
+211 Ormai, noi due da soli non possiamo più fare niente.
+212 Quindi non c'è più nessuna speranza?
+213 Allora ci resta solo fuggire da questa villa, o aspettare di farci divorare.
+214 A quanto pare.
+215 Che facciamo, Ryo?
+216 Ho un'idea.
+217 Vieni.
+218 Qui va bene. Da qui non puoi più scappare.
+219 Ryo, che vuoi dire?
+221 Che fai, mi punti il fucile? Mi stai prendendo in giro?
+222 Nessuno scherzo.
+223 Faccio sul serio.
+224 Muori, Fudo.
+225 Fermo, Ryo! Sei impazzito?!
+226 Smettila!
+228 Non ci riesco.
+229 No, non posso ucciderti davvero.
+230 Ryo! Perché l'hai fatto?!
+231 Era l'ultima risorsa.
+232 L'ultima risorsa?
+233 Ormai è impossibile che usciamo tutti e due vivi da questa villa.
+234 Perciò ti ho messo alle strette, perché il terrore della morte ti togliesse la ragione…
+235 Ryo, non vorrai dire che tu…
+236 Fudo, volevo che almeno tu…
+237 …ti fondessi con un demone e sopravvivessi.
+238 Ryo…
+240 Ryo!
+242 Fu… Fudo!
+245 Dibattiti di più! Di più, di più, ancora di più!
+247 Se non ti ribelli farà presto. Una volta nella mia bocca, |5.4| tutte le tue ossa si spezzeranno e finiranno in polvere.
+249 È finita… Mi divorerà!
+252 L'ho ottenuto… il potere del diavolo!
+253 Io… io sono Devilman!
+254 Che fai, Amon?!
+255 Non sono Amon.
+256 Sono il diavolo nato per cancellare voi demoni dalla faccia della Terra, |4.6| fino all'ultimo: Devilman!
+257 Un umano ti ha rubato la coscienza, Amon.
+258 Rubato? Di' piuttosto che è stato l'umano a prendersi il demone!
+259 Il corpo di un demone, i poteri di un demone…
+260 …li ho ottenuti per annientarvi!
+261 Agwel!
+262 Eh? Fermo! |2.2| Fermati!
+264 Si è fuso con un demone, ma quello è davvero |3.8| il dolce e timido Akira Fudo?
+265 Si gode la lotta. Gode nel massacrare.
+266 Ai miei occhi è più diavolo dei demoni.
+267 Un diavolo tra i diavoli.
+268 Forse, volendo creare un alleato dell'umanità…
+269 …ho creato il suo nemico più grande?
+270 Fudo!

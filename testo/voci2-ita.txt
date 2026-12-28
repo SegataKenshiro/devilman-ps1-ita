@@ -1,0 +1,258 @@
+# Capitolo 2 (voci DEV)
+0 Susumu, si è fatto tardi. Torniamo a casa.
+1 Se torno a casa, la mamma mi fa del male.
+2 Prima era buona. Però da un po'…
+3 Vedrai, prima o poi la mamma mi ucciderà.
+4 Ma… ma che dici!
+5 Se torno prima che arrivi papà, mi uccide.
+6 Susumu?
+7 Mamma!
+8 Susumu, andiamo a casa.
+9 Era così tardi che la mamma si è preoccupata.
+10 Che c'è, Susumu? La cena è già pronta.
+11 Signora, per favore, non faccia del male a Susumu.
+12 Fare del male a Susumu? Ma figurati!
+13 Lascia stare, Tare.
+14 Susumu, sai? Oggi papà è tornato presto, una volta tanto.
+15 Davvero? Allora vado!
+16 Grazie, Tare. Ciao!
+17 Papà, sono a casa!
+18 Papà, dove sei? Papà!
+19 Dove sei, papà?!
+20 Pensavi davvero che papà tornasse così presto?
+21 Hai parlato della mamma con degli estranei, vero?
+22 La mamma detesta i bambini chiacchieroni!
+23 Sono a casa! Sono tornato.
+24 Papà!
+25 Papà, la mamma… la mamma mi vuole…!
+26 Cos'ha fatto la mamma?
+28 Le persone vicine a noi scompaiono. |3.6| Chi fino a ieri era un essere umano, oggi è diventato un demone. |11| Finché gli uomini non ammetteranno l'esistenza dei demoni, |16.5| questi si avvicineranno furtivi, come ombre, senza farsi notare… |22.5| e li uccideranno.
+29 Chissà perché Susumu ha detto quelle cose. Sua mamma sembra così buona…
+30 Qualcosa non va, Tare?
+31 No, niente.
+32 Ah, sai? L'altro giorno Miki ha detto |3.4| che Akira ultimamente si è fatto più forte e che le piace.
+33 Che cosa?! Akira è il mio fidanzato!
+34 Ehi, Tare, io non ho mai detto una cosa simile!
+35 Però Miki è diventata rossa.
+36 Allora ti piace davvero Akira!
+37 Tare!
+38 Akira, senti un po'! Tare continua a…
+39 I demoni…
+40 Ehi, mi ascolti?
+41 Uffa, con quella faccia scura… Ma che articolo stai leggendo?
+42 Ultimamente succedono tante cose brutte, vero?
+43 Anche qui vicino, l'altro giorno…
+45 Ehi! Guardate fuori! Abbiamo superato il capolinea! |4| Più avanti dovrebbe essere ancora in costruzione!
+47 Accidenti! Avevo perso i sensi?
+48 Una persona normale sarebbe morta.
+49 Dove sono tutti?
+50 Miki!
+51 Tare!
+52 Sacchan!
+53 Miki!
+54 Non è Miki…
+55 Un demone!
+56 Gli umani, senza armi, sono creature deboli che non sanno fare niente.
+57 Tu non sei un semplice umano.
+58 Ah sì? Senza armi gli umani sarebbero creature deboli e incapaci?
+59 Allora ti faccio vedere |3| di cosa è capace un umano.
+60 Fatti sotto!
+61 Anche questo incidente è opera loro?
+63 Eh? Miki!
+64 Stai bene?
+65 I miei amici…
+66 Tu resta qui ferma. Io vado a vedere più avanti.
+67 Stai bene?
+68 Nooo! Un mostro! Non avvicinarti, non avvicinarti!
+69 È orribile. Questo è un inferno in terra.
+70 Anche qui…
+71 Non posso fare proprio niente?
+72 Hai visto quello di prima? È lui il demone che ha sepolto vive queste persone.
+73 Finché non li abbatti tutti…
+74 …non potrai salvare questa gente.
+75 Ryo!
+76 Che ci fai qui?
+77 Ah, già. Non te ne avevo ancora parlato.
+78 Dal giorno in cui ti sei fuso con il diavolo…
+79 …anch'io ho acquisito uno strano potere.
+80 Quando sei in pericolo, non so perché, lo sento.
+81 Forse è una specie di telepatia o di preveggenza.
+82 Anche tu hai un potere…
+83 Fudo, tu diventa Devilman e abbatti i demoni.
+84 Alle persone che salvi ci penso io. D'accordo?
+85 Il corpo principale del demone sembra ancora più avanti.
+86 Anche tu, con la tua forza eccezionale, |2.8| fa' attenzione agli attacchi mentali dei demoni.
+87 Certo, neanche la forza mentale di Devilman è cosa da poco.
+88 Comunque, non abbassare la guardia.
+89 A… aiutatemi!
+90 Soffri? Soffri, soffri! Assapora lentamente |5.5| il terrore di morire senza poterti muovere.
+91 Ti ho trovato! È opera tua?
+92 Eh? Un umano che viene qui di sua volontà? Che sorpresa.
+93 Interessante. Seguimi.
+94 Ti ho trovato! È opera tua?
+95 Amon?! Perché proprio tu…?
+96 Io non sono Amon.
+97 Sono Devilman.
+98 Ah, dunque ti sei fatto rubare il corpo da un umano.
+99 Hai scordato l'orgoglio di prode della stirpe dei demoni. |4.5| Traditore, ora avrai la tua punizione!
+100 Seguimi!
+101 Io, Agwel, messaggero dell'inferno, ti condurrò nelle viscere della terra.
+102 Non uscirai mai più vivo da qui! |5| Muori schiacciato!
+103 A quanto pare, invece, sei tu che hai mandato me all'inferno. |7| Ti ringrazio.
+104 Ti aspetto laggiù.
+105 Bah! Un appuntamento all'inferno con te? Neanche per sogno.
+106 Andiamo!
+107 Si sente bene?
+108 C'è il polso e respira. Nessuna ferita visibile. |4.2| Dev'essere solo svenuto. Avvisiamo la centrale.
+109 Centrale, rispondete. |2.2| Trovato un superstite poco lontano dal luogo dell'incidente. |7| Subito…
+112 Che succede? Rispondete! Cos'è successo?
+113 Nessuna anomalia.
+114 Fudo, l'uomo che ti ha aggredito era solo manovrato dai demoni!
+115 Se fai sul serio, un essere umano muore facilmente.
+116 Fagli perdere i sensi e fagli sputare l'acqua che lo controlla.
+117 Fudo, l'uomo che ti ha aggredito è solo manovrato dai demoni.
+118 Fagli perdere i sensi come ora e fagli sputare l'acqua che lo controlla.
+119 Ecco, Fudo: con i tuoi sensi affinati, prova a sentire |4.5| quante persone ci sono qui intorno.
+120 Tu dovresti riuscirci.
+121 Oltre a noi, cinque persone.
+122 Oltre a noi, sei persone.
+123 Oltre a noi, sette persone.
+124 Oltre a noi, otto persone.
+125 Salvale!
+126 Tare!
+128 Agwel…
+129 Perfino un bambino così piccolo…
+130 Non ti perdono!
+131 Eh eh eh. Senza l'acqua, il tuo corpo è così piccolo?
+132 Fammi vedere cosa sai fare con quel corpicino.
+133 Allora? Che c'è?
+134 Senza la forza dell'acqua non sei che un incapace.
+135 Te la farò pagare.
+136 Eh? Cos'è questa presenza?
+137 Somiglia a un demone, ma è un po' diversa. Sento una grande forza.
+138 È per questo che le presenze di Agwel e Gelmer si sono affievolite?
+139 Allora andiamo a dare un'occhiata.
+140 Lentamente, ma…
+141 …si avvicina qualcuno di molto potente.
+142 Non so perché, ma me lo dice l'istinto.
+143 Il sangue di diavolo che scorre in me…
+144 …freme per la gioia della battaglia.
+145 Sei tu il Devilman che ha rubato il corpo ad Amon, il prode dei demoni?
+146 Uno come te non merita che mi scomodi, |4| ma se lo ordina il re dei demoni Zenon, non ho scelta.
+147 Io, Zan, uno dei cento generali demoniaci, mi occuperò di te di persona.
+148 Hai sconfitto la mia ombra: niente male.
+149 Ma con una forza simile, non vali certo |3.5| le preoccupazioni del re dei demoni Zenon.
+150 Muori, Devilman.
+151 |5.2| Devilman, anche con quel tuo corpo eccezionale, |10.2| contro gli attacchi mentali di Psycho Jenny sei come un neonato!
+152 Stai bene? Fudo! Fudo!
+153 Ryo, ma io…
+154 Ah, ora ricordo. I demoni mi avevano circondato…
+155 Ryo, e i demoni?
+156 Quando sono arrivato, i demoni intorno a te erano già morti.
+157 Perché? Avrebbero potuto uccidermi.
+158 E poi, chi ha ucciso questi demoni…?
+159 Non lo so neanch'io. Ma mi basta che tu sia vivo.
+160 La vitalità di un diavolo è davvero notevole.
+161 Direi che non c'è più da preoccuparsi.
+162 Mentre siamo qui, le vittime potrebbero aumentare.
+163 E sono in pensiero per Miki e Sacchan.
+164 Fudo.
+165 So che è una contraddizione, ma…
+166 …non voglio più esporti al pericolo.
+167 Già. Però posso farlo soltanto io, no?
+168 Non morire.
+169 Ah!
+170 Oltre a me, il mostro ha portato via altre persone… Sono laggiù!
+171 Fratellone! |3| Akira!
+172 Sacchan!
+173 Akira…
+174 Io…
+175 Io sono morta!
+177 Morta? Sacchan, che vuol dire morta?
+178 Avevo paura. Mi faceva male.
+179 Mi ha strappato le braccia a morsi, mi ha squarciato il corpo… |5.8| e il sangue schizzava.
+180 Non potrò più stare con la mamma.
+181 Né giocare con papà.
+182 Non posso nemmeno dire addio ai miei amici.
+183 Non potrò più vederti, Akira…
+184 Volevo vivere ancora!
+185 Volevo vivere di più, molto di più!
+186 Sacchan!
+188 Che dolore…
+189 Aiutateci!
+190 Non voglio morire.
+191 Fa male!
+192 Nooo!
+193 Assassino!
+195 Mamma!
+197 Che dolore…
+198 Aiuto!
+199 Non voglio morire.
+200 Fa male!
+202 Assassino!
+204 Papà!
+206 Sei tu, a quanto pare, che hai eliminato Agwel e Gelmer.
+207 Ti ho trovato.
+210 Ti piace lo splendido guscio di Jinmen?
+211 Quando divoro un umano, ogni piastra del mio guscio |5| diventa il volto di chi ho mangiato.
+212 Il rancore di chi ho divorato affiora sul guscio che porto sulla schiena.
+213 Akira…!
+214 Non ho mai odiato voi demoni quanto adesso.
+215 Ti atteggi a eroe che difende gli umani?
+216 Odiami, odiami, odiami pure!
+217 Per un demone, essere odiato è un onore.
+218 Più si è forti, più si è odiati.
+220 Non ti perdono!
+222 L'hai ucciso.
+223 Guarda come soffre.
+224 Hai ucciso un essere umano, eh?
+226 Questi qui sono ancora come vivi, sai?
+227 Fanno parte del mio guscio, ma hanno ancora la loro coscienza.
+229 Smettila!
+230 Non uccidermi!
+232 Hai ucciso un altro essere umano.
+233 In confronto a te, io sono una brava persona.
+234 In fondo io li ho soltanto mangiati. |4.5| Per voi umani, mangiare esseri viventi non è un male.
+235 Non è così?
+236 Ma uccidere è una cosa che non si fa. Giusto? |7| Per questo io li ho mangiati senza ucciderli.
+237 Chi è stato mangiato da me è fortunato, no?
+238 Smettila!
+239 Non uccidermi!
+240 Aiuto!
+241 Non voglio morire!
+242 Hai ferito il mio guscio e hai sacrificato tre persone. |5.8| Per abbattere me, ne hai sacrificate tre!
+243 In qualunque stato si trovi, la vita di un essere umano |5| non ha sempre lo stesso valore?
+244 E con questo puoi dire davvero di proteggere gli umani?
+245 Sei un assassino! Avanti, uccidi ancora! |5.5| Continua a uccidere gli umani!
+246 Aiuto!
+247 No! Non voglio morire!
+248 Akira, uccidilo! |3.6| Io sono morta. Non pensare a me! |8.4| Sono morta!
+249 Sacchan…
+250 Fermo! Se mi uccidi, muore anche la bambina nel guscio! |6| Ti va bene? Morirà anche lei!
+251 Ma morirai anche tu, no?!
+252 Sacchan…
+253 E con questo… posso dire davvero |4| di proteggere gli esseri umani?
+255 Miki.
+256 Va' via! Mostro!
+258 Miki!
+259 Se non la salvi in fretta, questa donna morirà.
+260 Ma finché non ci uccidi, da lì non puoi tirarla fuori.
+262 Volevo aspettarti all'inferno, ma al mondo ci sono troppi malvagi: |5.8| l'inferno era pieno e mi hanno rimandato indietro. |11| "Sei arrivato troppo presto", mi hanno detto.
+263 Chi sarebbe l'incapace?
+265 Con la forza di Agwel e Gelmer sono rinato.
+266 E per fortuna, in questo corpo fuso, |4| restano le coscienze di tutti e tre.
+267 Non… non è possibile!
+268 Non avrai dimenticato che i demoni sanno fondersi.
+269 Assaggia fino in fondo i poteri di tutti e tre!
+270 Se non la salvi in fretta, quella donna morirà davvero.
+271 Questa non è la fine.
+272 È solo l'inizio.
+274 Ormai sono vicinissimi…
+276 Miki…
+277 Fudo!
+278 È tutto finito.
+279 Sì. Anche la presenza dei demoni è svanita.
+280 Sono arrivati i soccorritori. Ormai possiamo lasciare tutto a loro.
+281 La corsa folle della metropolitana, creduta un incidente, era una trama dei demoni. |6.4| Questo caso dimostrò che Devilman, Akira Fudo, |11.4| è l'unica arma per opporsi ai demoni. |16.2| Ma per noi due era solo l'inizio della lotta contro la stirpe dei demoni. |25.4| In seguito, il fatto fu presentato come un incidente dovuto a un errore di manutenzione… |33.6| …e dalla mente dei superstiti il ricordo dei demoni svanì.
+282 Quell'anno gli esseri umani, a poco a poco, venivano trasformati in demoni. |5.8| In segreto, all'insaputa di tutti, i demoni avanzavano nel mondo degli uomini.
+225 Sei proprio un essere crudele.

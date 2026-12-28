@@ -1,0 +1,25 @@
+Con cosa è stata provata (Mednafen 1.32.1 su Mac, comandi programmati)
+----------------------------------------------------------------------
+Su questo disco unico:
+- Avvio in inglese; menu Option con tutte le righe nuove, lingua cambiata dieci volte di fila, spiegazione dei comandi in italiano,
+  uscita con X e con cerchio.
+- Inizio dei tre capitoli in italiano e in inglese; versione TV: capitolo 1 in italiano, capitolo 2 in inglese.
+- Tutti gli oggetti dell'inventario e titoli di coda della versione TV nelle due lingue; schermata finale in italiano.
+- Dopo il finale, con italiano e comandi moderni, si torna al titolo e le due scelte restano.
+- Memory card: salvataggio, riavvio e caricamento in italiano/moderno; un salvataggio inglese/classico caricato dopo aver scelto
+  l'italiano.
+- Comandi moderni, otto direzioni: giuste in 28 stanze del capitolo 1 (italiano e inglese) e in tutte le 53 stanze del capitolo 2
+  raggiungibili dalle porte (italiano), comprese le arene di Zan, di Jinmen e dello scontro finale. Dove ci sono nemici la prova è
+  fatta con l'energia bloccata da un trucco; mentre viene colpito il personaggio non risponde. I boss non sono stati battuti così.
+- Combattimenti con un giocatore automatico (capitolo 2, energia vera, energia psichica di partenza portata al valore che
+  permette la trasformazione): contro i demoni comuni, su 14 scontri, 9 vinti e 1 perso coi comandi moderni, 7 vinti e 1 perso
+  coi classici; gli altri non erano finiti allo scadere del tempo. Contro i boss ha perso sempre, con entrambi i comandi.
+- Comandi classici: stessi movimenti del disco senza i comandi moderni, passo per passo, in due situazioni (capitolo 1 e capitolo 2).
+- 28 voci della versione TV erano doppie nel disco: ora si leggono dalla copia uguale, e lo spazio liberato ospita la seconda lingua.
+  Fatte partire una per una nel gioco: i dati caricati sono quelli originali.
+- Tutti i file delle due lingue confrontati con quelli delle versioni di lavoro a una lingua sola; codici di controllo del CD (EDC/ECC) validi.
+Provato solo con le versioni di lavoro a una lingua sola, che hanno gli stessi testi e lo stesso codice dei comandi: tutte le stanze con punti da esaminare,
+scontri finali, casse, appigli, porte e scale, trasformazione.
+NON provati: partita intera, enigmi, finale del capitolo 1, finali della versione TV, console vera, CD masterizzato, altri emulatori,
+Delta Patcher e xdelta3 (la patch è stata verificata con un applicatore scritto apposta).
+Se il gioco si blocca o compaiono grafiche rovinate, segnala il punto esatto, la lingua e i comandi scelti.
