@@ -8,7 +8,7 @@ tank controls or modern ones.
 
 2026 Hack & Translation Segata Kenshiro.
 
-> ⚠️ **This is a beta (v1.1 beta, 29 December 2026).** Tested in the Mednafen emulator only, on selected
+> ⚠️ **v1.1, 29 December 2026.** Tested in the Mednafen emulator only, on selected
 > parts of the game: no full playthrough and no real hardware yet. Keep a backup of your saves.
 > Reports are welcome in the [Issues](../../issues).
 
@@ -39,7 +39,7 @@ be. The patch changes **Track 1** only:
    the one you choose. Or use `xdelta3` from a terminal, which writes a new file:
 
 ```
-xdelta3 -d -s "Devil Man (Japan) (Track 1).bin" "Devil Man (Japan) (Track 1) [English + Italian v1.1 beta Segata Kenshiro].xdelta" "new.bin"
+xdelta3 -d -s "Devil Man (Japan) (Track 1).bin" "Devil Man (Japan) (Track 1) [English + Italian v1.1 Segata Kenshiro].xdelta" "new.bin"
 ```
 
 3. Check the result against the table above. If you used `xdelta3`, give the new file the name of the original Track 1. The `.cue` and
@@ -77,10 +77,10 @@ With modern controls you push the d-pad where you want to go on screen. All the 
 
 ## Versions
 
-- **v1.1 beta** (29 December 2026): the translation credit is now on the title screen, under the original
+- **v1.1** (29 December 2026): the translation credit is now on the title screen, under the original
   copyrights. The rest of the game is the same. If you have v1.0, apply this patch to the original Japanese
   disc, not to the translated one.
-- **v1.0 beta** (29 December 2026): first public release.
+- **v1.0** (29 December 2026): first public release.
 
 ## Credits
 
@@ -97,7 +97,7 @@ Una sola patch, due lingue per **Devilman** (PlayStation, Bandai, 2000, SLPS-022
 Dal menu **Option** scegli inglese o italiano, e lì scegli anche i comandi: quelli originali «a carro armato»
 oppure quelli moderni.
 
-> ⚠️ **È una beta (v1.1 beta, 29 dicembre 2026).** Provata solo nell'emulatore Mednafen e su parti scelte del
+> ⚠️ **v1.1, 29 dicembre 2026.** Provata solo nell'emulatore Mednafen e su parti scelte del
 > gioco: mancano una partita intera e la console vera. Tieni una copia dei salvataggi. Segnalazioni
 > benvenute nelle [Issues](../../issues).
 
@@ -139,10 +139,10 @@ andare: tutti i dettagli sono in [`patch/LEGGIMI.txt`](patch/LEGGIMI.txt).
 
 ### Versioni
 
-- **v1.1 beta** (29 dicembre 2026): la firma della traduzione è sulla schermata del titolo, sotto i copyright
+- **v1.1** (29 dicembre 2026): la firma della traduzione è sulla schermata del titolo, sotto i copyright
   originali. Il resto del gioco è uguale. Se hai la v1.0, applica questa patch al disco giapponese originale,
   non a quello già tradotto.
-- **v1.0 beta** (29 dicembre 2026): prima versione pubblica.
+- **v1.0** (29 dicembre 2026): prima versione pubblica.
 
 ### Limiti noti
 

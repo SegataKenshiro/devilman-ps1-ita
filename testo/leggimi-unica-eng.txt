@@ -1,9 +1,9 @@
-DEVILMAN (PlayStation, Bandai, 2000) - ENGLISH + ITALIAN, v1.1 BETA
+DEVILMAN (PlayStation, Bandai, 2000) - ENGLISH + ITALIAN, v1.1
 =================================================================
 Language and controls (classic or modern) of your choice, on a single disc
 (C)2026 Segata Kenshiro English/Italian Translation
 
-New in v1.1: the translation credit under the copyrights on the title screen. The rest of the game is the same as v1.0 beta.
+New in v1.1: the translation credit under the copyrights on the title screen. The rest of the game is the same as v1.0.
 If you already have v1.0, apply this patch to the original Japanese disc, not to the translated one.
 
 What it is

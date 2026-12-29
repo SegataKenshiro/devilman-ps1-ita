@@ -3,7 +3,7 @@ import os
 Q=os.path.dirname(os.path.abspath(__file__))+'/../'; R=lambda p:open(Q+p,encoding='utf8').read()
 def tra(t,a,b): i=t.index(a); return t[i:t.index(b,i)].rstrip()+'\n'
 I=R('patch/Italiano/LEGGIMI.txt'); E=R('patch/English/README.txt'); CI=R('testo/leggimi-comandi-ita.txt'); CE=R('testo/leggimi-comandi-eng.txt')
-ita='''DEVILMAN (PlayStation, Bandai, 2000) - INGLESE + ITALIANO, v1.1 BETA
+ita='''DEVILMAN (PlayStation, Bandai, 2000) - INGLESE + ITALIANO, v1.1
 =============================================================
 Lingua e comandi (classici o moderni) a scelta, su un solo disco
 (C)2026 Segata Kenshiro English/Italian Translation
@@ -33,7 +33,7 @@ Se le impronte non coincidono, il disco di partenza non è quello giusto.
 
 @PROVE
 '''+I[I.index('Limiti conosciuti\n'):]
-eng='''DEVILMAN (PlayStation, Bandai, 2000) - ENGLISH + ITALIAN, v1.1 BETA
+eng='''DEVILMAN (PlayStation, Bandai, 2000) - ENGLISH + ITALIAN, v1.1
 =================================================================
 Language and controls (classic or modern) of your choice, on a single disc
 (C)2026 Segata Kenshiro English/Italian Translation
@@ -68,6 +68,6 @@ ita=cambia(ita,'e applica la patch. Oppure da terminale:','e applica la patch. U
 ita=cambia(ita,'3. Dai al file ottenuto','3. Se hai usato xdelta3, dai al file ottenuto')
 eng=cambia(eng,'and apply the patch. Or, from a terminal:','and apply the patch. Use the COPY:\n   Delta Patcher (3.1.6 on Mac) does not create a new file, it changes the one you choose. Or, from a terminal:')
 eng=cambia(eng,'3. Give the resulting file','3. If you used xdelta3, give the resulting file')
-ita=cambia(ita,'@NOVITA','\nNovita\' della v1.1: la firma della traduzione sotto i copyright del titolo. Il resto del gioco e\' uguale alla v1.0 beta.\nSe hai gia\' la v1.0, applica questa patch al disco giapponese originale, non a quello gia\' tradotto.'.replace("Novita'",'Novità').replace("e' uguale",'è uguale').replace("gia'",'già'))
-eng=cambia(eng,'@NOVITA','\nNew in v1.1: the translation credit under the copyrights on the title screen. The rest of the game is the same as v1.0 beta.\nIf you already have v1.0, apply this patch to the original Japanese disc, not to the translated one.')
+ita=cambia(ita,'@NOVITA','\nNovita\' della v1.1: la firma della traduzione sotto i copyright del titolo. Il resto del gioco e\' uguale alla v1.0.\nSe hai gia\' la v1.0, applica questa patch al disco giapponese originale, non a quello gia\' tradotto.'.replace("Novita'",'Novità').replace("e' uguale",'è uguale').replace("gia'",'già'))
+eng=cambia(eng,'@NOVITA','\nNew in v1.1: the translation credit under the copyrights on the title screen. The rest of the game is the same as v1.0.\nIf you already have v1.0, apply this patch to the original Japanese disc, not to the translated one.')
 for n,t in(('ita',ita),('eng',eng)): open(Q+f'testo/leggimi-unica-{n}.txt','w',encoding='utf8').write(t.replace('@PROVE',R(f'testo/prove-unica-{n}.txt').rstrip()+'\n'))

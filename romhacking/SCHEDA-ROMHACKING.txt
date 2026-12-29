@@ -1,0 +1,62 @@
+SCHEDA PER ROMHACKING.NET - Devilman (PlayStation), v1.1 (senza "beta" nella scheda: scelta di Alessio)
+Due invii: 1) il gioco (nel database c'e' solo il Devilman per NES), 2) la traduzione.
+Una scheda sola per ITA/ENG (scelta di Alessio): il campo Language del sito accetta una lingua, messo English. Immagini vere 320x240, dalla memoria video.
+
+=== 1. GIOCO  https://www.romhacking.net/games/addentrypage/
+Primary Title: Devilman
+Alternate Title: Debiruman   (il sito accetta solo lettere latine)
+Publisher: Bandai
+Release Date: 13 April 2000   (PSX Data Center, Giant Bomb)
+Genre: Action Adventure   (GameFAQs, riferimento del sito, non controllato)
+Platform: PlayStation
+Titlescreen: title-original.png
+--- DESCRIPTION
+Devilman is a survival horror action adventure for the PlayStation, released only in Japan by Bandai in 2000 and based on Go Nagai's manga of the same name.
+
+The player follows Akira Fudo, a student drawn into a war against ancient demons by his friend Ryo Asuka. The story is divided into three chapters and is told through fully voiced scenes. The player explores pre-rendered locations, collects items and fights demons in real time. Chapters 1 and 2 also have an alternate version based on the TV anime.
+
+=== 2. TRADUZIONE ENG/ITA  https://www.romhacking.net/translations/addentrypage/
+Title: Devilman - English/Italian Translation
+Category: Fully Playable | Platform: PlayStation | Game: Devilman | Language: English
+Author: SegataKenshiro | Version: 1.1 | Release Date: 2026-12-29
+Download: https://www.segatakenshiro.it/fan-translations/devilman-playstation-english   (scelta di Alessio: pagina del sito, non GitHub)
+Title Image: title-patched.png | Image1-4: eng1-options, eng2-subtitles, ita2-subtitles, ita1-chapter
+--- DESCRIPTION
+English and Italian translation of Devilman, the survival horror game released by Bandai only in Japan in 2000 for the PlayStation and based on Go Nagai's manga. Both languages are in a single patch: the game starts in English, and Italian can be selected from the Option menu.
+
+The patch has been tested on Mednafen only, on selected parts of the game. There has been no full playthrough yet and no boss has been beaten with the patch. It has not been tested on original hardware. Reports are welcome.
+
+Translated content:
+
+- Subtitles for the spoken lines, which have no text at all in the original game: 574 voice clips
+- The messages shown while exploring, the diary, the report and the newspaper
+- Inventory, controller descriptions, chapter titles, staff roll and final screen
+- The TV version of chapters 1 and 2
+
+New options, saved with the others:
+
+- Language: English or Italian
+- Movement: Classic (the original tank controls) or Modern (the character walks in the direction pressed on screen)
+
+Not translated:
+
+- The title logo and the original copyright line, and the menus, which are already in English in the original game
+- The song lyrics burned into the TV movie
+- Signs and posters in the scenery
+
+Known limits:
+
+- The voices stay in Japanese and were transcribed from the audio: some shouted lines may be inaccurate
+- 32 of the 67 staff names are only probable readings; they are listed in the readme
+- Language and controls can be changed only from the main menu, not during play
+
+Apply the xdelta patch to Track 1 of the Japanese disc (bin/cue, two tracks): "Devil Man (Japan) (Track 1).bin", 184,702,560 bytes, CRC32 2EF1C374, SHA-1 1B3F0219A9F564DCBDBCA618A79FEA5806FC5E7C. The patched track has the same size, CRC32 0B484C97, SHA-1 B33E277D2AA583D9B49241A859609660FA284B6E. The .cue file and Track 2 stay as they are. Tested with Delta Patcher 3.1.6.
+
+This is a free fan work, not affiliated with Bandai, Dynamic Planning or Go Nagai.
+
+=== ROM / ISO INFORMATION
+Serial: SLPS-02275
+File: Devil Man (Japan) (Track 1).bin
+File SHA-1: 1B3F0219A9F564DCBDBCA618A79FEA5806FC5E7C
+File CRC32: 2EF1C374
+File MD5: CFAE8A0BAD1D83189373BD7740002079
