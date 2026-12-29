@@ -1,7 +1,10 @@
-DEVILMAN (PlayStation, Bandai, 2000) - INGLESE + ITALIANO, v1.0 BETA
+DEVILMAN (PlayStation, Bandai, 2000) - INGLESE + ITALIANO, v1.1 BETA
 =============================================================
 Lingua e comandi (classici o moderni) a scelta, su un solo disco
-(C)2026 Segata Kenshiro Italian Translation
+(C)2026 Segata Kenshiro English/Italian Translation
+
+Novità della v1.1: la firma della traduzione sotto i copyright del titolo. Il resto del gioco è uguale alla v1.0 beta.
+Se hai già la v1.0, applica questa patch al disco giapponese originale, non a quello già tradotto.
 
 Cos'è
 -----
@@ -58,9 +61,9 @@ Come si applica
 Risultato atteso (traccia 1)
 ----------------------------
   dimensione  184.702.560 byte (la stessa: entra su un normale CD)
-  MD5    52a53ff3b94099679e0ed399c9546499
-  SHA-1  3946af86db9f74abcb2ab38c548ec6cd23a525f1
-  CRC32  e85f07e2
+  MD5    6b177f21ddc953e11a2f20bf20bf0535
+  SHA-1  b33e277d2aa583d9b49241a859609660fa284b6e
+  CRC32  0b484c97
 Se le impronte non coincidono, il disco di partenza non è quello giusto.
 
 Con cosa è stata provata (Mednafen 1.32.1 su Mac, comandi programmati)

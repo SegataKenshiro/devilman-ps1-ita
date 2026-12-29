@@ -223,8 +223,27 @@ def evegra(ling,q):
         a[ch]=b[ch]; return Image.fromarray(a)
     out+=[_due(d,0xb7000,0xc1800,gio)]
     out+=[_due(d,0xf9800,None,pen),_due(d,0xfb000,None,pen)]; return bytes(d),out
+FIRMA=('2026','Segata Kenshiro English/Italian Translation')   # preceduta dal (c) dei copyright originali
+def firma(d,prg):
+    """Firma sotto i copyright del titolo. La riga originale e' fatta di due pezzi del foglio HOPNTEX 0 (gruppo 0x5654 di OPNPRG): copiati
+    identici in zone vuote dello stesso foglio e allungati verso il basso, cosi' la firma sta negli stessi due pezzi (niente byte in piu').
+    Il gioco perde una colonna dove i pezzi si toccano: la giuntura GI cade in uno spazio vuoto di tutte e due le righe. Coordinate W: pezzo = W-160, centro del titolo 175."""
+    GI,H=84,30; A,B,LB=(0,222),(192,128),GI-32; u,_=lz.apri(d,0); t=tim.leggi(u[0x200:]); im=tim.immagine(t,1).convert('RGB'); prg=bytearray(prg)
+    for (x,y),w in((A,256),(B,LB)):
+        assert np.array(im.crop((x,y,x+w,y+H))).max()==0 and x+w<=256 and y+H<256,'zona non vuota'
+    W=Image.new('RGB',(GI+256,H)); W.paste(im.crop((0,200,48,212)),(32,0)); W.paste(im.crop((0,160,232,173)),(88,0))
+    assert np.array(im.crop((232,160,256,176))).max()==0
+    f=font(SB,12); C=(200,200,200); a,b=FIRMA; la=round(f.getlength(a)); x0=GI-2-la
+    scrivi(W,[a],f,16,14,x=x0,col=C); scrivi(W,[b],f,16,14,x=GI+2,col=C)
+    c=np.array(im.crop((0,200,14,212)).convert('L')); k=np.where(c.max(0)>40)[0]; r=np.where(c[:,:k[-1]+1].max(1)>40)[0]; W.paste(im.crop((k[0],200+r[0],k[-1]+1,201+r[-1])),(x0-(k[-1]-k[0]+1)-2,21-(r[-1]-r[0]+1)//2))
+    z=np.array(W).max(2); q=np.where(z[14:].max(0)>40)[0]; assert z[:,GI-1:GI+2].max()==0 and z[:,:32].max()==0; print('firma da',q[0],'a',q[-1],'centro',(q[0]+q[-1])/2)
+    im.paste(W.crop((32,0,GI,H)),B); im.paste(W.crop((GI,0,GI+256,H)),A)
+    u=u[:0x200]+rimetti(u[0x200:],t,im,1); print('firma',blocco(d,0,u))
+    v=(2,0, 0,160,56,120,30784,56,256,16, 0,200,0,120,30784,56,48,16); fo='<2H4B4H4B4H'; assert struct.unpack_from(fo,prg,0x5654)==v
+    struct.pack_into(fo,prg,0x5654,2,0, *A,GI-32,120,30784,56,256,H, *B,0,120,30784,56,LB,H); return bytes(prg)
 def tutto(ling):
     q=lunghi(ling); m={}; m['TDATA/EVEMES.BIN'],m['PROG/AKRPRG.BIN'],_=messaggi(ling,q); h=F('HDATA/HOPNTEX.BIN'); m['PROG/OPNPRG.BIN'],_=comandi(ling,h)
+    m['PROG/OPNPRG.BIN']=firma(h,m['PROG/OPNPRG.BIN'])
     av=_due(h,0x6000,0,lambda im:scrivi(togli(im,(40,75,319,150),170),q['avviso'],font(SB,20),25,82,cx=160),(0x17460,0x1eca0)); m['HDATA/HOPNTEX.BIN']=bytes(h)
     m['TDATA/EVEGRA.BIN'],o=evegra(ling,q); e=F('HDATA/HENDTEX.BIN'); m['PROG/ENDPRG.BIN'],c=crediti(ling,e)
     if q.get('silen'):

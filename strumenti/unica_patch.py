@@ -3,7 +3,7 @@ import os,sys,hashlib,zlib,subprocess
 Q=os.path.dirname(os.path.abspath(__file__)); os.chdir(Q+'/../lavoro'); sys.path.insert(0,Q); sys.path.insert(0,Q+'/../lavoro')
 import settore
 S='originale/Devil Man (Japan) (Track 1).bin'; D='disco-unico/Devilman.bin'; a=open(S,'rb').read(); assert hashlib.md5(a).hexdigest()=='cfae8a0bad1d83189373bd7740002079'
-c='../patch-unica'; os.makedirs(c,exist_ok=True); p=c+'/Devil Man (Japan) (Track 1) [English + Italian v1.0 beta Segata Kenshiro].xdelta'
+c='../patch-unica'; os.makedirs(c,exist_ok=True); p=c+'/Devil Man (Japan) (Track 1) [English + Italian v1.1 beta Segata Kenshiro].xdelta'
 subprocess.run([sys.executable,Q+'/crea_patch.py',S,D,p],check=True)
 subprocess.run([sys.executable,'-I',Q+'/vcdiff.py',S,p,'verifica/unica.bin'],check=True,stdout=subprocess.DEVNULL)
 b=open('verifica/unica.bin','rb').read(); assert b==open(D,'rb').read() and len(b)==len(a)==184702560
