@@ -48,9 +48,10 @@ Parti dal disco GIAPPONESE originale, mai da un disco già modificato.
 Come si applica
 ---------------
 1. Fai una copia della cartella del gioco e tieni da parte l'originale.
-2. Con Delta Patcher (Windows, macOS, Linux) scegli la traccia 1, scegli il file .xdelta e applica la patch. Oppure da terminale:
+2. Con Delta Patcher (Windows, macOS, Linux) scegli la traccia 1, scegli il file .xdelta e applica la patch. Usa la COPIA:
+   Delta Patcher (3.1.6 su Mac) non crea un file nuovo, modifica quello che scegli. Oppure da terminale:
      xdelta3 -d -s "Devil Man (Japan) (Track 1).bin" "nome della patch.xdelta" "traccia 1 modificata.bin"
-3. Dai al file ottenuto lo stesso nome della traccia 1 originale e mettilo al suo posto nella COPIA: il file .cue e la
+3. Se hai usato xdelta3, dai al file ottenuto lo stesso nome della traccia 1 originale e mettilo al suo posto nella COPIA: il file .cue e la
    traccia 2 (audio) restano quelli originali.
 4. Avvia il gioco dal file .cue.
 
@@ -84,8 +85,9 @@ Su questo disco unico:
 - Tutti i file delle due lingue confrontati con quelli delle versioni di lavoro a una lingua sola; codici di controllo del CD (EDC/ECC) validi.
 Provato solo con le versioni di lavoro a una lingua sola, che hanno gli stessi testi e lo stesso codice dei comandi: tutte le stanze con punti da esaminare,
 scontri finali, casse, appigli, porte e scale, trasformazione.
+Delta Patcher 3.1.6 su macOS: applica la patch e dà il risultato atteso.
 NON provati: partita intera, enigmi, finale del capitolo 1, finali della versione TV, console vera, CD masterizzato, altri emulatori,
-Delta Patcher e xdelta3 (la patch è stata verificata con un applicatore scritto apposta).
+xdelta3 da terminale.
 Se il gioco si blocca o compaiono grafiche rovinate, segnala il punto esatto, la lingua e i comandi scelti.
 
 Limiti conosciuti

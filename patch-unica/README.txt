@@ -48,9 +48,10 @@ Start from the original JAPANESE disc, never from an already modified one.
 How to apply
 ------------
 1. Make a copy of the game folder and keep the original safe.
-2. With Delta Patcher (Windows, macOS, Linux) choose track 1, choose the .xdelta file and apply the patch. Or, from a terminal:
+2. With Delta Patcher (Windows, macOS, Linux) choose track 1, choose the .xdelta file and apply the patch. Use the COPY:
+   Delta Patcher (3.1.6 on Mac) does not create a new file, it changes the one you choose. Or, from a terminal:
      xdelta3 -d -s "Devil Man (Japan) (Track 1).bin" "patch name.xdelta" "patched track 1.bin"
-3. Give the resulting file the same name as the original track 1 and put it in its place in the COPY: the .cue file and
+3. If you used xdelta3, give the resulting file the same name as the original track 1 and put it in its place in the COPY: the .cue file and
    track 2 (audio) stay as they are.
 4. Start the game from the .cue file.
 
@@ -83,8 +84,9 @@ On this all-in-one disc:
 - All files of both languages compared with those of the single-language working versions; CD error-correction codes (EDC/ECC) valid.
 Tested only with the single-language working versions, which have the same texts and the same controls code: all rooms with examinable spots, final
 battles, crates, ledges, doors and stairs, transformation.
+Delta Patcher 3.1.6 on macOS: it applies the patch and gives the expected result.
 NOT tested: a full playthrough, puzzles, the ending of chapter 1, the TV version endings, real hardware, a burned CD, other
-emulators, Delta Patcher and xdelta3 (the patch was verified with a purpose-built patcher).
+emulators, xdelta3 from a terminal.
 If the game freezes or graphics look broken, please report the exact spot, the language and the controls selected.
 
 Known limitations

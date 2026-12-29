@@ -1,6 +1,6 @@
 **Beta.** One patch, two languages: English and Italian for **Devilman** (PlayStation, 2000), with classic or modern controls. You choose both from the Option menu.
 
-- **Apply to:** Track 1 of the Japanese disc (184,702,560 bytes, CRC32 `2EF1C374`), with Delta Patcher or xdelta3.
+- **Apply to:** Track 1 of the Japanese disc (184,702,560 bytes, CRC32 `2EF1C374`), with Delta Patcher or xdelta3. Work on a copy: Delta Patcher changes the file you choose.
 - **Result:** CRC32 `E85F07E2`, SHA-1 `3946AF86DB9F74ABCB2AB38C548EC6CD23A525F1`.
 - **Beta means:** tested in Mednafen only, on selected parts of the game. No full playthrough, no real hardware, no boss beaten yet. Back up your saves and report problems in the Issues.
 
@@ -8,7 +8,7 @@
 
 **Beta.** Una sola patch, due lingue: inglese e italiano, con comandi classici o moderni. Si sceglie tutto dal menu Option. Il gioco parte in inglese.
 
-- **Da applicare a:** traccia 1 del disco giapponese (184.702.560 byte, CRC32 `2EF1C374`), con Delta Patcher o xdelta3.
+- **Da applicare a:** traccia 1 del disco giapponese (184.702.560 byte, CRC32 `2EF1C374`), con Delta Patcher o xdelta3. Lavora su una copia: Delta Patcher modifica il file che scegli.
 - **Risultato:** CRC32 `E85F07E2`, SHA-1 `3946AF86DB9F74ABCB2AB38C548EC6CD23A525F1`.
 - **Beta vuol dire:** provata solo in Mednafen e su parti scelte del gioco. Mancano partita intera e console vera, e nessun boss è ancora stato battuto. Tieni una copia dei salvataggi e segnala i problemi nelle Issues.
 

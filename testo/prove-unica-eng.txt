@@ -19,6 +19,7 @@ On this all-in-one disc:
 - All files of both languages compared with those of the single-language working versions; CD error-correction codes (EDC/ECC) valid.
 Tested only with the single-language working versions, which have the same texts and the same controls code: all rooms with examinable spots, final
 battles, crates, ledges, doors and stairs, transformation.
+Delta Patcher 3.1.6 on macOS: it applies the patch and gives the expected result.
 NOT tested: a full playthrough, puzzles, the ending of chapter 1, the TV version endings, real hardware, a burned CD, other
-emulators, Delta Patcher and xdelta3 (the patch was verified with a purpose-built patcher).
+emulators, xdelta3 from a terminal.
 If the game freezes or graphics look broken, please report the exact spot, the language and the controls selected.

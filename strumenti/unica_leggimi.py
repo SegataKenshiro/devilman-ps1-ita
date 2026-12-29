@@ -61,4 +61,9 @@ If the checksums do not match, the source disc is not the right one.
 
 @PROVE
 '''+E[E.index('Known limitations\n'):]
+def cambia(t,a,b): assert t.count(a)==1,a; return t.replace(a,b)
+ita=cambia(ita,'e applica la patch. Oppure da terminale:','e applica la patch. Usa la COPIA:\n   Delta Patcher (3.1.6 su Mac) non crea un file nuovo, modifica quello che scegli. Oppure da terminale:')
+ita=cambia(ita,'3. Dai al file ottenuto','3. Se hai usato xdelta3, dai al file ottenuto')
+eng=cambia(eng,'and apply the patch. Or, from a terminal:','and apply the patch. Use the COPY:\n   Delta Patcher (3.1.6 on Mac) does not create a new file, it changes the one you choose. Or, from a terminal:')
+eng=cambia(eng,'3. Give the resulting file','3. If you used xdelta3, give the resulting file')
 for n,t in(('ita',ita),('eng',eng)): open(Q+f'testo/leggimi-unica-{n}.txt','w',encoding='utf8').write(t.replace('@PROVE',R(f'testo/prove-unica-{n}.txt').rstrip()+'\n'))

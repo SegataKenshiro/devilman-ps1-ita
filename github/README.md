@@ -35,18 +35,19 @@ be. The patch changes **Track 1** only:
 ## How to apply
 
 1. Make a backup copy of the disc folder.
-2. Apply the `.xdelta` file to Track 1 with Delta Patcher or any xdelta3 tool:
+2. Apply the `.xdelta` file to Track 1 **of the copy** with Delta Patcher. It does not create a new file: it changes
+   the one you choose. Or use `xdelta3` from a terminal, which writes a new file:
 
 ```
 xdelta3 -d -s "Devil Man (Japan) (Track 1).bin" "Devil Man (Japan) (Track 1) [English + Italian v1.0 beta Segata Kenshiro].xdelta" "new.bin"
 ```
 
-3. Check the result against the table above, then give it the name of the original Track 1. The `.cue` and
+3. Check the result against the table above. If you used `xdelta3`, give the new file the name of the original Track 1. The `.cue` and
    Track 2 stay as they are.
 4. Open the `.cue`.
 
-I checked the patch with my own xdelta decoder, not with these two programs yet: the checksums tell you
-whether it went well.
+I tested it with Delta Patcher 3.1.6 on Mac and the result is correct. I haven't tried `xdelta3` from a terminal yet:
+if the checksums match, it worked.
 
 ## What it does
 
@@ -101,14 +102,15 @@ patch cambia solo la **traccia 1**: i codici di controllo sono nella [tabella qu
 ### Come applicare
 
 1. Fai una copia della cartella del disco.
-2. Applica il file `.xdelta` alla traccia 1 con Delta Patcher, o con `xdelta3` da terminale (il comando è
+2. Applica il file `.xdelta` alla traccia 1 **della copia** con Delta Patcher. Non crea un file nuovo: modifica
+   quello che scegli. Oppure usa `xdelta3` da terminale, che scrive un file nuovo (il comando è
    [qui sopra](#how-to-apply)).
-3. Confronta il risultato con la tabella e dagli il nome della traccia 1 originale. Il `.cue` e la traccia 2
+3. Confronta il risultato con la tabella. Se hai usato `xdelta3`, dai al file nuovo il nome della traccia 1 originale. Il `.cue` e la traccia 2
    restano come sono.
 4. Apri il `.cue`.
 
-La patch l'ho controllata con un decodificatore xdelta mio, non ancora con questi due programmi: se i codici
-coincidono, è andata bene.
+Con Delta Patcher 3.1.6 su Mac l'ho provata e il risultato è giusto. Con `xdelta3` da terminale non ancora: se i
+codici coincidono, è andata bene.
 
 ### Cosa fa
 
