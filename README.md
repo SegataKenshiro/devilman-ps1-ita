@@ -1,3 +1,10 @@
-# Devilman (PS1): cantiere della traduzione
+# Devilman (PlayStation, 2000): the translation workshop
 
-Strumenti, testi e note. Si parte da `PIANO.md`. Il gioco non è incluso. La patch pubblica è in `devilman-ps1-multi-patch`.
+Tools, texts and notes behind the English and Italian translation of Devilman.
+
+- **Start here: [GUIDE.md](GUIDE.md)** — how the work was done, the choices behind it, and how to use the tools on your own.
+- **Just want to play?** Get the patch from [devilman-ps1-multi-patch](https://github.com/SegataKenshiro/devilman-ps1-multi-patch).
+
+The game is not included: you need your own copy of the Japanese disc.
+
+🇮🇹 Strumenti, testi e note della traduzione. Si parte da [GUIDE.md](GUIDE.md) (in inglese); il diario di lavoro in italiano è [PIANO.md](PIANO.md). Il gioco non è incluso.
