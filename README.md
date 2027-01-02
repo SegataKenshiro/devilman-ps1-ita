@@ -8,3 +8,7 @@ Tools, texts and notes behind the English and Italian translation of Devilman.
 The game is not included: you need your own copy of the Japanese disc.
 
 🇮🇹 Strumenti, testi e note della traduzione. Si parte da [GUIDE.md](GUIDE.md) (in inglese); il diario di lavoro in italiano è [PIANO.md](PIANO.md). Il gioco non è incluso.
+
+## Support me
+
+My work is free and always will be, but if you feel like it, you can buy me a coffee on [Ko-fi](https://ko-fi.com/segatakenshiro)!
